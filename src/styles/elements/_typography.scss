@@ -27,3 +27,15 @@ h2 {
 p {
   text-wrap: pretty;
 }
+
+// Los controles no heredan la letra por defecto.
+button {
+  font: inherit;
+}
+
+// La REF de cada modelo va en <data value>, en Space Mono Bold como en los
+// carruseles (skin.md); es el único peso que se carga.
+data {
+  font-family: var(--font-mono);
+  font-weight: 700;
+}

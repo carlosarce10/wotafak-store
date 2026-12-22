@@ -1,0 +1,32 @@
+// Un vacío o un error (pages.md): centrado en su bloque, con un icono, qué
+// pasó, qué hacer y su acción. Sin rojo: como texto o icono no llega sobre el
+// negro (skin.md).
+.c-empty-state {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  padding: var(--space-12) var(--space-4);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  text-align: center;
+
+  &__icon {
+    inline-size: var(--target-size);
+    block-size: var(--target-size);
+    color: var(--color-text-medium);
+  }
+
+  &__description {
+    max-inline-size: 36ch;
+    color: var(--color-text-medium);
+  }
+
+  // En columna: dos botones no caben en una fila a 360 px, y una fila no se
+  // parte en dos (buttons.md). La principal va primero.
+  &__actions {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-2);
+    margin-block-start: var(--space-3);
+  }
+}

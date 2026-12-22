@@ -12,15 +12,16 @@ comando, nunca se estiman.
 | Errores del linter                                | 0   | `npm run lint`                                                |
 | Errores de Stylelint                              | 0   | `npm run lint:styles`                                         |
 | Archivos sin formato                              | 0   | `npm run format:check`                                        |
-| Código muerto: archivos, exports y dependencias   | 3   | `npm run lint:dead`                                           |
+| Código muerto: archivos, exports y dependencias   | 2   | `npm run lint:dead`                                           |
 | Excepciones `*-disable` del linter y de Stylelint | 0   | `grep -rE "(eslint\|oxlint\|stylelint)-disable" src \| wc -l` |
 
 ## Puntos abiertos
 
-- `react-hook-form`, `zod` y `@hookform/resolvers` están instalados y sin uso
-  hasta el primer formulario. Con él, `lint:dead` llega a 0 y entra en
+- `react-hook-form` y `@hookform/resolvers` están instalados y sin uso hasta
+  el primer formulario. Con él, `lint:dead` llega a 0 y entra en
   `npm run verify`.
 
 ## Evolución
 
 - 2026-12-22: línea base al adoptar `frontend-standards`.
+- 2026-12-22: código muerto de 3 a 2: `zod` valida el catálogo (D-6).

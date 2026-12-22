@@ -1,0 +1,52 @@
+// La tarjeta de un modelo (cards.md): la foto y la REF, y toda ella es el
+// enlace. La foto se acomoda según su modo: la mano pegada al borde por donde
+// sale el brazo, el tenis suelto con aire y la foto completa llenando el cuadro.
+.c-product-card {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding-block-end: var(--space-4);
+  color: var(--color-text);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  &__photo {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 1;
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    object-fit: contain;
+    object-position: var(--photo-x, 50%) var(--photo-y, 50%);
+
+    &--cutout {
+      padding: var(--space-4);
+    }
+
+    &--full {
+      object-fit: cover;
+    }
+
+    &--left {
+      --photo-x: 0%;
+    }
+
+    &--right {
+      --photo-x: 100%;
+    }
+
+    &--bottom {
+      --photo-y: 100%;
+    }
+  }
+
+  &__ref {
+    padding-inline: var(--space-1);
+    font-size: var(--font-size-sm);
+  }
+}

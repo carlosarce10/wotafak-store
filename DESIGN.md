@@ -61,6 +61,7 @@ motion:
   exit: 140ms
   base: 180ms
   surface: 240ms
+  loop: 1200ms
 ---
 
 # Piel · Wotafak23 Boutique
@@ -105,7 +106,7 @@ Las de los carruseles, servidas desde el sitio con Fontsource (D-4):
 - **Anton** para los titulares, en mayúsculas con `text-transform`; el titular
   gigante usa `--font-size-display`.
 - **Montserrat** para todo lo demás, desde 500; la itálica, para remates.
-- **Space Mono** para la REF de cada modelo.
+- **Space Mono** Bold para la REF de cada modelo, siempre en `<data value>`.
 - **Permanent Marker** sólo para un acento de brocha («Semana 52»), nunca para
   texto que haya que leer.
 
@@ -121,6 +122,23 @@ Las de los carruseles, servidas desde el sitio con Fontsource (D-4):
 | Confirmación         | `ConfirmDialog`             |
 
 Sin campos de fecha: la tienda no pide fechas.
+
+## Tarjeta de modelo
+
+Lo que enseña cada modelo en una rejilla, con sus niveles (`cards.md`). La
+tarjeta entera es un solo enlace, sin botones dentro (N4): abre WhatsApp con la
+REF ya escrita y se lee en voz alta «Pedir P0040-02 por WhatsApp».
+
+| Campo                   | Nivel  | Cómo se ve                                                                                                                                                                    |
+| ----------------------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Foto                    | N1     | Cuadrada sobre `--color-surface`, con `--radius-md`. La mano, pegada al borde por donde sale el brazo; el tenis suelto, centrado y con aire; la foto completa llena el cuadro |
+| REF                     | N1     | Debajo de la foto, en Space Mono. Nada va encima del producto                                                                                                                 |
+| Tipo y marca            | Oculto | Hoy vienen vacíos; como N2 dirían «Sin datos» en cada tarjeta                                                                                                                 |
+| Carrusel, lote y fechas | Oculto | Datos internos: el carrusel ya va en la REF y la semana la dice el título de la sección                                                                                       |
+| Modo, lados y medidas   | Oculto | No se ven: acomodan la foto y reservan su lugar                                                                                                                               |
+
+La rejilla deja 2 px entre fotos (`--space-hairline`): dos columnas desde
+360 px y hasta cinco. Mientras carga, el esqueleto repite la foto y la REF.
 
 ## Contraste
 

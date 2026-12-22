@@ -1,0 +1,38 @@
+// El esqueleto de lo que carga (states.md): la forma de lo que viene, en el
+// tono de la superficie, con un pulso que se detiene con «reducir movimiento».
+.c-skeleton {
+  display: block;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  animation: c-skeleton-pulse var(--motion-loop) var(--motion-ease) infinite alternate;
+
+  &--photo {
+    aspect-ratio: 1;
+    border-radius: var(--radius-md);
+  }
+
+  // Un renglón: va dentro de un elemento con la letra del texto que sustituye.
+  &--text {
+    display: inline-block;
+    inline-size: 8em;
+    block-size: 1em;
+    vertical-align: middle;
+  }
+
+  &--title {
+    inline-size: 10em;
+    block-size: var(--font-size-2xl);
+  }
+}
+
+@keyframes c-skeleton-pulse {
+  to {
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .c-skeleton {
+    animation: none;
+  }
+}

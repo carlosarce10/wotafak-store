@@ -75,3 +75,46 @@ ID. Formato en `.claude/rules/docs.md`.
 - **Descartado:** seguir al sistema (D-3); un tercer valor «Sistema» en el
   selector, que vuelve a abrir en blanco con el teléfono en claro; guardar el
   tema en la URL, porque es de la persona y no de la pantalla.
+
+## D-6 · El catálogo es el que exporta wotafak-social, sin backend
+
+- **Fecha:** 2026-12-22
+- **Decisión:** la tienda lee archivos estáticos que el agente `wotafak-social`
+  sube a `https://img.wotafak23.com/web/` al programar un lote: un índice de
+  semanas, un archivo por semana y las fotos en WebP. El contrato está en
+  `docs/catalog-contract.md`, y los esquemas de `src/api/catalog.ts` lo validan:
+  un archivo que no lo cumple es un error, nunca datos a medias.
+  `VITE_CATALOG_URL` sólo cambia la carpeta para probar con otra. Los datos de
+  contacto (WhatsApp, grupo, redes, anticipo, pagos y entrega) se copian en
+  `src/lib/shop.ts` desde `tienda` de `config/social.json` de ese repo, y si
+  cambian, cambian en los dos.
+- **Por qué:** la tienda no vende en línea, así que un catálogo de sólo lectura
+  no necesita servidor. El agente ya tiene las fotos, el recorte del tenis y la
+  REF de cada pieza, y ya sube al mismo hosting. Los contactos van copiados para
+  que el WhatsApp funcione aunque el catálogo no cargue.
+- **Descartado:** un backend o una base de datos propios; leer la cola del
+  Google Sheet, que es de las publicaciones y no refleja lo que se oculta;
+  tomar los contactos del catálogo, porque si no carga no queda a quién
+  escribir.
+
+## D-7 · Todo el historial, un archivo por semana ISO y miniatura de 600 px
+
+- **Fecha:** 2026-12-22
+- **Decisión:** el catálogo guarda todos los drops desde el primer carrusel.
+  Cada semana ISO, la del momento en que se programó el lote, es un archivo, y
+  el índice las lista de la más nueva a la más vieja. El inicio muestra la
+  primera del índice, no la semana del reloj. Cada foto tiene dos WebP: hasta
+  1200 px de lado largo y una miniatura de hasta 600 px, que la tarjeta ofrece
+  con `srcset`; ninguna se agranda.
+- **Por qué:**
+  - **Historial:** Carlos pidió todo el historial.
+  - **Un archivo por semana:** el inicio baja sólo lo nuevo; la semana más
+    grande pesa 55 KB.
+  - **La primera del índice:** el drop de la semana pasada sigue siendo el
+    nuevo hasta que llega otro. Con el reloj, el inicio quedaría vacío desde el
+    lunes hasta el primer lote programado.
+  - **600 px:** a dos columnas, el cuadro de un teléfono de 360 px con densidad
+    3 pide unos 490 px reales, y 480 se quedaban cortos. Carlos lo dejó «a lo
+    que se vea mejor».
+- **Descartado:** un solo archivo con todo el historial, que crece sin fin; la
+  semana del reloj; la miniatura de 480 px del plan.

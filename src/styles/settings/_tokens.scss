@@ -64,7 +64,8 @@
   --font-size-3xl: 2.5rem;
   --font-size-display: clamp(3.5rem, 2rem + 12vw, 9rem);
 
-  // Espacio
+  // Espacio. El de 2 px separa las fotos de una rejilla, casi pegadas.
+  --space-hairline: 0.125rem;
   --space-1: 0.25rem;
   --space-2: 0.5rem;
   --space-3: 0.75rem;
@@ -84,6 +85,8 @@
   --motion-exit: 140ms;
   --motion-base: 180ms;
   --motion-surface: 240ms;
+  // Sólo los indicadores de carga, en bucle: pasan de 250 ms a propósito.
+  --motion-loop: 1200ms;
   --motion-ease: ease-out;
   --motion-distance: 0.5rem;
   --motion-scale: 0.98;

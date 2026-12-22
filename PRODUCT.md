@@ -28,9 +28,11 @@ Sólo compradores. La tienda no se administra desde aquí.
 2. Elegir un modelo y mandar su REF por WhatsApp para confirmar talla, precio y
    disponibilidad.
 3. Buscar y filtrar por tipo (sneakers, gorras, playeras, bolsas, ropa) y por
-   marca. Nunca por talla ni por precio.
+   marca. Nunca por talla ni por precio. Las fotos aún no traen tipo ni marca
+   (`docs/catalog-contract.md`): el filtro espera a que los traigan.
 4. Saber cómo apartar: con un anticipo de $300 como mínimo, por transferencia o
    en efectivo, después de confirmar con el proveedor.
+5. Ver los drops anteriores, semana por semana, desde el primero (D-7).
 
 ## Restricciones
 
