@@ -1,0 +1,22 @@
+// Hoja global en capas de ITCSS (.claude/rules/itcss.md). Cada parcial se
+// registra aquí, dentro de su capa; la carga sólo el arranque (src/app/main.tsx).
+@use 'sass:meta';
+
+@layer settings, generic, elements, objects, components, utilities;
+
+@layer settings {
+  @include meta.load-css('settings/tokens');
+}
+
+@layer generic {
+  @include meta.load-css('generic/reset');
+}
+
+@layer elements {
+  @include meta.load-css('elements/page');
+  @include meta.load-css('elements/typography');
+}
+
+@layer objects {
+  @include meta.load-css('objects/page');
+}

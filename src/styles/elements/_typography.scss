@@ -1,0 +1,10 @@
+// La única hoja que declara familias (stylelint.config.js → typographySheets).
+html {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: var(--font-size-2xl);
+  line-height: 1.2;
+}

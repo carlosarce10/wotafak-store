@@ -1,0 +1,25 @@
+// Tokens provisionales y neutros, en los dos temas: la piel de verdad la define
+// /frontend-standards:skin en DESIGN.md.
+:root {
+  color-scheme: light dark;
+
+  // Color
+  --color-surface: light-dark(#fff, #141414);
+  --color-text: light-dark(#1a1a1a, #ededed);
+  --color-text-muted: light-dark(#5c5c5c, #a3a3a3);
+  --color-accent: light-dark(#0b5fd7, #7ab4ff);
+  --color-focus: light-dark(#0b5fd7, #7ab4ff);
+
+  // Espacio
+  --space-2: 0.5rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  // Tamaño de letra
+  --font-size-md: 1rem;
+  --font-size-2xl: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
+
+  // Maquetación
+  --page-max-width: 72rem;
+}
