@@ -1,0 +1,6 @@
+// Una pila: sus hijos uno debajo del otro, con el mismo aire entre ellos.
+.o-stack {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+}

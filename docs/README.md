@@ -15,5 +15,6 @@ archivo y carpeta van en inglés; el contenido, en español.
 | [`TECH-DEBT.md`](TECH-DEBT.md)               | Contadores de deuda que sólo bajan, con el comando que los mide                          |
 | [`ISSUES.md`](ISSUES.md)                     | Lo encontrado y no arreglado en el cambio en que apareció                                |
 | [`contrast-pairs.json`](contrast-pairs.json) | Los pares de color de la piel que comprueba `contrast.mjs`, en los dos temas             |
+| [`catalog-contract.md`](catalog-contract.md) | Los archivos del catálogo que exporta `wotafak-social` y cómo los lee la tienda          |
 | [`TESTING.md`](TESTING.md)                   | Cómo se prueba: diagnóstico, decisiones de capas y pipeline, y las reglas de cada prueba |
 | [`CHANGELOG.md`](CHANGELOG.md)               | Una entrada por integración en `main`: qué cambió, para quién y sus IDs                  |
