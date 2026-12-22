@@ -9,7 +9,7 @@ archivo y carpeta van en inglés; el contenido, en español.
 | [`CLAUDE.md`](../CLAUDE.md)    | Las reglas de todo el repo: comandos, estructura, convenciones, Git                      |
 | [`.claude/`](../.claude)       | Las rules por tipo de archivo, los permisos y el estándar que sigue                      |
 | [`AGENTS.md`](../AGENTS.md)    | Disciplina de alcance y reporte para agentes que no son Claude Code                      |
-| `PRODUCT.md` (por escribir)    | Quién usa la app, dónde, con qué, y las restricciones que salen de ahí                   |
+| [`PRODUCT.md`](../PRODUCT.md)  | Quién usa la app, dónde, con qué, y las restricciones que salen de ahí                   |
 | `DESIGN.md` (por escribir)     | La piel: tokens, roles, componentes de la casa y contraste                               |
 | [`DECISIONS.md`](DECISIONS.md) | Lo decidido, con su porqué; no se vuelve a discutir sin otra entrada                     |
 | [`TECH-DEBT.md`](TECH-DEBT.md) | Contadores de deuda que sólo bajan, con el comando que los mide                          |

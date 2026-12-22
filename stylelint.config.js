@@ -44,7 +44,7 @@ export const CONFIG = {
   // puede ajustar (`v-` en Vuetify). Vacío si no hay librería.
   vendorClasses: [],
   // PRODUCT.md dice «Teléfono primero»: los mixins sólo suman con min-width.
-  mobileFirst: false,
+  mobileFirst: true,
 };
 
 // BEM: bloque, bloque__elemento, bloque--modificador.

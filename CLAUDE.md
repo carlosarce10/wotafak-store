@@ -1,7 +1,8 @@
 # Wotafak Store
 
-Quién lo usa y en qué condiciones está en `PRODUCT.md`; cómo se ve, en
-`DESIGN.md`.
+Catálogo en línea de Wotafak23 Boutique: sneakers y ropa streetwear que se
+piden por WhatsApp con la REF de cada modelo, sin precios ni tallas. Quién lo
+usa y en qué condiciones está en `PRODUCT.md`; cómo se ve, en `DESIGN.md`.
 
 ## Stack
 
