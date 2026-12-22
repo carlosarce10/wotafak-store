@@ -1,6 +1,6 @@
-# Estrategia de pruebas — {{nombre del proyecto}}
+# Estrategia de pruebas — Wotafak23 Boutique
 
-> **Estado:** borrador · **Última revisión:** {{AAAA-MM-DD}} · **Responsable:** {{nombre}}
+> **Estado:** borrador · **Última revisión:** 2026-12-22 · **Responsable:** Carlos
 >
 > Este archivo es la fuente de verdad sobre cómo se prueba este proyecto. Lo leen las personas y los agentes de IA antes de escribir, cambiar o borrar pruebas. Si una rule de `.claude/rules/` dice otra cosa, manda este archivo.
 
@@ -34,19 +34,19 @@ Máxima confianza por minuto de CI y por hora de mantenimiento. Toda decisión d
 
 ## 2. Contexto del proyecto `👤`
 
-| Campo                             | Valor                                                         |
-| --------------------------------- | ------------------------------------------------------------- |
-| Qué hace el producto (1–2 líneas) | {{ }}                                                         |
-| Usuarios principales              | {{ }}                                                         |
-| Stack frontend                    | {{p. ej. Vue 3 + Pinia + Vite / React + React Router + Vite}} |
-| Lenguaje y tipos                  | {{JS sin tipos / JS + JSDoc `@ts-check` / TypeScript}}        |
-| Backend                           | {{¿Lo controla este equipo? ¿Hay especificación OpenAPI?}}    |
-| Autenticación                     | {{p. ej. SSO, JWT, sesión}}                                   |
-| Ambientes disponibles             | {{local / dev / QA / staging}}                                |
-| CI                                | {{herramienta y archivo de configuración}}                    |
-| Tiempo actual del pipeline de PR  | {{ }}                                                         |
-| Pruebas que ya existen            | {{herramientas y cantidad aproximada}}                        |
-| Flujos que no pueden fallar       | {{ }}                                                         |
+| Campo                             | Valor                                                                                 |
+| --------------------------------- | ------------------------------------------------------------------------------------- |
+| Qué hace el producto (1–2 líneas) | Catálogo del drop semanal; cada modelo se pide por WhatsApp con su REF (`PRODUCT.md`) |
+| Usuarios principales              | Quien compra streetwear, desde el teléfono (`PRODUCT.md`)                             |
+| Stack frontend                    | React 19, React Router 8, TanStack Query 5, Zod y Vite 8 (`package.json`)             |
+| Lenguaje y tipos                  | TypeScript con `strict`                                                               |
+| Backend                           | No hay: archivos JSON que exporta `wotafak-social`, del mismo dueño (D-6)             |
+| Autenticación                     | No hay                                                                                |
+| Ambientes disponibles             | Local; la tienda aún no está publicada                                                |
+| CI                                | No hay (sin `.github/`)                                                               |
+| Tiempo actual del pipeline de PR  | No hay pipeline                                                                       |
+| Pruebas que ya existen            | 22 en 6 archivos, con Vitest, Testing Library y MSW                                   |
+| Flujos que no pueden fallar       | Que cargue el drop (P1)                                                               |
 
 ---
 
@@ -64,27 +64,27 @@ Cada respuesta usa este formato:
 
 _Optimiza:_ priorizar por riesgo, no por cobertura.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** que no cargue el drop. Es lo primero que ve quien entra.
+- **Evidencia:** Carlos, 2026-12-22.
+- **Certeza:** alta.
 
 #### P2 · ¿Dónde han salido los bugs de verdad? `🤝`
 
 _Optimiza:_ poner pruebas donde el riesgo ya está demostrado.
 _Cómo:_ la IA cruza los archivos con más cambios en los últimos meses (Anexo B) con su tamaño y complejidad, y revisa el gestor de tickets. Las personas agregan los incidentes que no quedaron registrados.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** No hay historial que cruzar: el repo empezó el 2026-12-22 y no hay incidentes registrados.
+- **Evidencia:** `git log`; `docs/ISSUES.md`.
+- **Certeza:** alta en que no hay datos.
 
 #### P3 · Cuando un bug llegó a producción, ¿en qué capa debió atraparse y por qué no lo hizo? `🤝`
 
 _Optimiza:_ saber si la arquitectura de pruebas funciona o solo existe.
 _Cómo:_ la IA lista los bugs de producción del gestor de tickets (si están etiquetados) y propone la capa. Una persona confirma la causa.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** No aplica todavía: la tienda no está publicada. El único bug de código registrado, I-1, se vio en desarrollo y le toca la capa de integración.
+- **Evidencia:** `docs/ISSUES.md`; `src/app/queryClient.test.ts`.
+- **Certeza:** alta.
 
 ### Diseño y límites
 
@@ -93,45 +93,45 @@ _Cómo:_ la IA lista los bugs de producción del gestor de tickets (si están et
 _Optimiza:_ mandar cada cosa a la capa más barata que la cubra.
 _Cómo:_ clasificar los módulos de `src/`. Lógica: utilidades, composables o hooks, stores, transformaciones de datos. Conexión: vistas, layouts y wrappers de librerías.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** Lógica: `src/lib/`, `src/api/http.ts`, los esquemas de `src/api/catalog.ts` y `src/ui/useSkeleton.ts`. Conexión: `src/app/`, `src/home/HomePage.tsx` (que además decide el orden de los estados) y el resto de `src/ui/`.
+- **Evidencia:** lectura de `src/`.
+- **Certeza:** alta.
 
 #### P5 · Si refactorizo sin cambiar el comportamiento, ¿cuántas pruebas se rompen? `🤖`
 
 _Optimiza:_ menos falsas alarmas.
 _Cómo:_ buscar en las pruebas existentes accesos a detalles internos: la instancia del componente (`wrapper.vm`), espías sobre métodos internos, snapshots grandes de HTML y selectores por clase CSS.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** Ninguna por refactor interno: no hay snapshots, espías ni selectores por clase. Una prueba de `HomePage` sí conoce la llave de caché `['catalog', …]`, para forzar una actualización.
+- **Evidencia:** `src/home/HomePage.test.tsx`.
+- **Certeza:** alta.
 
 #### P6 · Si meto un bug a propósito, ¿cuántas pruebas fallan? `🤖`
 
 _Optimiza:_ detectar pruebas decorativas.
 _Cómo:_ correr mutation testing (Stryker) en 1 o 2 módulos críticos. La versión manual: cambiar una condición, correr las pruebas y revertir.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** 12 de 12 bugs puestos a mano dejaron la suite en rojo: el reintento (2), conservar los datos (2), el botón ocupado, la zona de las fechas, los tiempos del esqueleto (2), el contrato (2), el mensaje de WhatsApp y el singular. No se corrió Stryker, y nada mide la tarjeta (`srcSet`, acomodo de la foto) ni `ThemeSwitch`.
+- **Evidencia:** cada cambio se corrió con `vitest run` y se revirtió, el 2026-12-22.
+- **Certeza:** alta en lo probado; media en el resto.
 
 #### P7 · ¿Qué se simula y a qué nivel? `🤖`
 
 _Optimiza:_ que los mocks no mientan.
 _Cómo:_ auditar los `vi.mock` / `jest.mock` sobre módulos propios frente a la simulación de red con MSW (Anexo B). Reportar cuáles rompen la regla 5.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** Sólo la red, con MSW. No hay ningún `vi.mock`. Una petición sin handler es un error.
+- **Evidencia:** `src/test/server.ts` y `src/test/setup.ts`.
+- **Certeza:** alta.
 
 #### P8 · ¿Quién garantiza que el contrato con el backend no cambió? `🤝`
 
 _Optimiza:_ que los datos simulados sigan siendo fieles al backend real.
 _Cómo:_ la IA revisa si existe un esquema OpenAPI o JSON Schema y si los mocks se validan contra él. Una persona define quién es dueño del contrato y cómo se avisan los cambios.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** Zod valida cada archivo al leerlo y el contrato está escrito, pero las factories se hicieron a mano: nada automático avisa si `wotafak-social` cambia el formato antes de publicarlo.
+- **Evidencia:** `src/api/catalog.ts`, `docs/catalog-contract.md`, `src/test/catalogFactory.ts`.
+- **Certeza:** alta. Falta decidir cómo se avisa un cambio.
 
 ### Velocidad del feedback
 
@@ -140,27 +140,27 @@ _Cómo:_ la IA revisa si existe un esquema OpenAPI o JSON Schema y si los mocks 
 _Optimiza:_ tener un presupuesto de tiempo por etapa.
 _Cómo:_ llenar la columna "Presupuesto" de la tabla 4.3.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** en el pre-commit acepta unos segundos más por las pruebas relacionadas. El presupuesto del CI queda pendiente hasta que haya uno.
+- **Evidencia:** Carlos, 2026-12-22.
+- **Certeza:** alta en el pre-commit.
 
 #### P10 · ¿Qué pruebas corren en cada momento y por qué ahí? `🤖`
 
 _Optimiza:_ que nada lento bloquee lo rápido.
 _Cómo:_ leer la configuración del CI, los scripts de `package.json` y los hooks de git (husky, lint-staged).
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** en el pre-commit, lint, formato y las pruebas relacionadas con lo que entra. La suite completa va en `npm run verify`, a mano. No hay CI.
+- **Evidencia:** `lint-staged` en `package.json` y `.husky/pre-commit`.
+- **Certeza:** alta.
 
 #### P11 · ¿Cuáles son las 10 pruebas más lentas y valen lo que cuestan? `🤝`
 
 _Optimiza:_ atacar primero donde más tiempo se pierde.
 _Cómo:_ la IA mide con los reportes JSON (Anexo B). Una persona decide cuáles se conservan, se bajan de capa o se borran.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** Ninguna pesa: la suite completa tarda alrededor de 1 s.
+- **Evidencia:** salida de `npm test`, 2026-12-22.
+- **Certeza:** alta.
 
 ### Confiabilidad del resultado
 
@@ -169,27 +169,27 @@ _Cómo:_ la IA mide con los reportes JSON (Anexo B). Una persona decide cuáles 
 _Optimiza:_ que el equipo vuelva a confiar en el rojo.
 _Cómo:_ la IA revisa el historial del CI, si tiene acceso: reintentos y pruebas que pasan y fallan sin cambios de código. Una persona lo confirma.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** No aplica: no hay CI.
+- **Evidencia:** no existe `.github/`.
+- **Certeza:** alta.
 
 #### P13 · Si una prueba falla, ¿se sabe qué se rompió en menos de un minuto? `🤖`
 
 _Optimiza:_ el tiempo de diagnóstico.
 _Cómo:_ revisar los nombres de las pruebas, cuántos comportamientos verifica cada una y si e2e guarda traza, captura o video al fallar.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** Sí: cada prueba nombra un comportamiento.
+- **Evidencia:** los `*.test.ts(x)`.
+- **Certeza:** media: aún no falla ninguna en el uso diario.
 
 #### P14 · ¿Las pruebas dan siempre el mismo resultado? `🤖`
 
 _Optimiza:_ eliminar falsas alarmas.
 _Cómo:_ buscar fechas reales, valores aleatorios, temporizadores sin reloj falso, dependencias de zona horaria y esperas fijas. Correr la suite en orden aleatorio y repetida (Anexo B).
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** Sí, hasta donde se midió: zona horaria fija, reloj falso en el esqueleto y sin esperas fijas. Pasó también en orden aleatorio, una vez.
+- **Evidencia:** `vitest.config.ts`; `npx vitest run --sequence.shuffle`.
+- **Certeza:** media: no se repitió muchas veces.
 
 ### Datos y mantenimiento
 
@@ -198,18 +198,18 @@ _Cómo:_ buscar fechas reales, valores aleatorios, temporizadores sin reloj fals
 _Optimiza:_ poder correr en paralelo sin fallas al azar.
 _Cómo:_ buscar estado compartido entre pruebas: variables de módulo, stores que no se reinician, base de datos compartida en e2e.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** Sí: cada prueba crea su `QueryClient` y sus datos, y los handlers se reinician. La excepción es `queryClient.test.ts`, que usa el cliente real de la app y lo vacía al terminar.
+- **Evidencia:** `src/test/renderWithQuery.tsx`, `src/test/setup.ts`.
+- **Certeza:** alta.
 
 #### P16 · ¿Hay pruebas que repiten lo que ya cubre otra capa? ¿Quién mantiene cada área? `🤝`
 
 _Optimiza:_ el costo de mantenimiento. Borrar también es optimizar.
 _Cómo:_ la IA detecta duplicados entre capas. Una persona asigna un dueño a cada área.
 
-- **Respuesta:** _pendiente_
-- **Evidencia:**
-- **Certeza:**
+- **Respuesta:** No hay duplicados: una sola capa por comportamiento. Falta el dueño de cada área.
+- **Evidencia:** los 6 archivos de prueba.
+- **Certeza:** alta.
 
 ---
 
@@ -218,11 +218,11 @@ _Cómo:_ la IA detecta duplicados entre capas. Una persona asigna un dueño a ca
 ### 4.1 Forma de la suite
 
 - [ ] **Pirámide:** mucha lógica de negocio. La mayoría de pruebas son unitarias.
-- [ ] **Trofeo:** un frontend que conecta componentes, store y API con poca lógica propia. La mayoría de pruebas son de integración.
+- [x] **Trofeo:** un frontend que conecta componentes, store y API con poca lógica propia. La mayoría de pruebas son de integración.
 - [ ] **Panal:** muchos servicios que se comunican. La mayoría son de integración por servicio, más contratos.
 - [ ] **Empezar arriba y bajar:** legacy sin puntos de inyección. Primero e2e como red de seguridad, y se baja de capa al refactorizar.
 
-**Elegida:** _pendiente_ · **Por qué (citar P#):**
+**Elegida:** trofeo (Carlos, 2026-12-22) · **Por qué (citar P#):** la tienda conecta el catálogo con la pantalla y tiene poca lógica propia (P4), y lo más grave es que el drop no cargue (P1), que sólo se ve con la pantalla montada y la red simulada.
 
 ### 4.2 Capas
 

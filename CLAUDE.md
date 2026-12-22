@@ -22,9 +22,10 @@ npm run build         # tipos y build de producción
 npm run typecheck     # tipos con tsc, con techo de 0 errores
 npm run lint          # oxlint con reglas tipadas, sin avisos
 npm run lint:styles   # Stylelint sin avisos
+npm test              # Vitest, una pasada (nunca en modo watch desde un agente)
 npm run lint:dead     # knip: archivos, exports y dependencias sin uso (contador en TECH-DEBT)
 npm run format        # Prettier sobre todo el repo: no lo corras
-npm run verify        # formato, lint, estilos, tipos y build: lo mismo que el CI
+npm run verify        # formato, lint, estilos, tipos, pruebas y build: lo mismo que el CI
 ```
 
 Formatea sólo lo que tocaste, `npx prettier --write <archivo>…`, y sólo si el
@@ -56,6 +57,7 @@ src/
 ├── <dominio>/     # una carpeta por funcionalidad (api, ui, lib)
 ├── api/           # cliente HTTP, errores y queries por recurso (lib)
 ├── ui/            # componentes visuales, sin lógica de negocio (nada del proyecto)
+├── test/          # preparación de Vitest, red simulada y datos de prueba
 ├── styles/        # SCSS en capas de ITCSS; lo importa sólo el arranque
 └── lib/           # funciones puras, sin React (nada del proyecto)
 docs/              # registros y guías (índice: docs/README.md)
