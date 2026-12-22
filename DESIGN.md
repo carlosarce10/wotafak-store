@@ -1,0 +1,140 @@
+---
+name: Wotafak23 Boutique
+description: Hype streetwear de noche — negro, brillo rojo desde abajo y grano; titulares gigantes en Anton con el producto delante
+source: src/styles/settings/_tokens.scss
+colors:
+  light:
+    primary: '#B30000'
+    on-primary: '#FFFFFF'
+    background: '#FFFFFF'
+    surface: '#F2F2F2'
+    on-surface: '#000000'
+    glow: '#D9D9D9'
+    success: '#166536'
+    warning: '#7A4900'
+    error: '#B30000'
+    info: on-surface
+  dark:
+    primary: '#B30000'
+    on-primary: '#FFFFFF'
+    background: '#000000'
+    surface: '#0D0D0D'
+    on-surface: '#FFFFFF'
+    glow: '#B30000 al 45 %'
+    success: '#34C67A'
+    warning: '#F2B84B'
+    error: '#B30000'
+    info: on-surface
+roles:
+  action: primary
+  structure: background
+  highlight: primary
+neutrals:
+  text: 0.87
+  medium: 0.7
+  muted: 0.6
+  disabled: 0.38
+  border: 0.12
+  subtle: 0.05
+typography:
+  display: Anton
+  body: Montserrat
+  mono: Space Mono
+  accent: Permanent Marker
+  scale:
+    xs: 12px
+    sm: 14px
+    base: 16px
+    lg: 18px
+    xl: 22px
+    2xl: 28px
+    3xl: 40px
+    display: 56–144px
+radius:
+  sm: 6px
+  md: 12px
+  lg: 20px
+  pill: 999px
+shadow: none
+motion:
+  fast: 120ms
+  exit: 140ms
+  base: 180ms
+  surface: 240ms
+---
+
+# Piel · Wotafak23 Boutique
+
+La de las publicaciones de Wotafak23 en Instagram y Facebook, llevada a la web:
+los cuatro colores del logo (negro, blanco, el rojo `#B30000` y el gris
+`#D9D9D9`), el ambiente «noche» de los carruseles y sus fuentes. El tema claro
+sale de su ambiente «estudio»: blanco que baja al gris de la marca, con el mismo
+rojo. Los valores de arriba los copia el archivo de tokens; si no cuadran, manda
+el archivo de tokens y este documento se corrige.
+
+## Roles
+
+| Rol               | Token o clase                                         | Uso                                                                 |
+| ----------------- | ----------------------------------------------------- | ------------------------------------------------------------------- |
+| Acción principal  | `--color-primary` con `--color-on-primary`            | Relleno rojo con texto blanco: «Pedir por WhatsApp»                 |
+| Acción secundaria | `--color-primary-tonal` con `--color-text`            | Junto a la principal, con el texto en tinta normal (D-2)            |
+| Estructura        | `--color-structure` y `--color-border`                | Encabezado y menú, separados por un borde                           |
+| Cifra destacada   | `--color-highlight` con `--color-on-highlight`        | El anticipo («Aparta con $300»), en pastilla roja. Una por pantalla |
+| Estado            | `--color-success`, `--color-warning`, `--color-error` | Sólo estado, siempre con icono o texto                              |
+| Información       | `--color-info` (la tinta normal)                      | Con su icono; no tiene color propio                                 |
+| Enlace            | `--color-link`                                        | Rojo en claro y blanco en oscuro, siempre subrayado                 |
+
+## Marca
+
+- **El rojo es siempre `#B30000`.** El más vivo de algunas campañas (Buen Fin,
+  vacantes) no entra en la web.
+- **Logo:** PNG con fondo transparente (`logo.png` del material de la marca;
+  `logo-wtf.png` trae fondo blanco). Arriba a la izquierda, sin deformarse y
+  nunca sobre el rojo.
+- **El patrón de «23» girados** es un recurso propio: va en franjas o fondos,
+  nunca detrás de texto que se tenga que leer ni encima del producto.
+- **Nada va encima del producto:** ni texto, ni logo, ni pastillas, ni el
+  grano. Detrás sí, como el titular gigante de la portada.
+- **Íconos de redes:** los de Simple Icons, en el color del texto.
+
+## Tipografía
+
+Las de los carruseles, servidas desde el sitio con Fontsource (D-4):
+
+- **Anton** para los titulares, en mayúsculas con `text-transform`; el titular
+  gigante usa `--font-size-display`.
+- **Montserrat** para todo lo demás, desde 500; la itálica, para remates.
+- **Space Mono** para la REF de cada modelo.
+- **Permanent Marker** sólo para un acento de brocha («Semana 52»), nunca para
+  texto que haya que leer.
+
+## Componentes de la casa
+
+| Rol                  | Componente en este proyecto |
+| -------------------- | --------------------------- |
+| Encabezado de página | `PageHeader`                |
+| Barra de la pantalla | `PageToolbar`               |
+| Bloque de contenido  | `SectionCard`               |
+| Panel de detalle     | `DetailPanel`               |
+| Vacío o error        | `EmptyState`                |
+| Confirmación         | `ConfirmDialog`             |
+
+Sin campos de fecha: la tienda no pide fechas.
+
+## Contraste
+
+Comprobado con `contrast.mjs` (skill `/frontend-standards:skin`) el
+2026-12-22: 50 de 50 pares llegan a AA en los dos temas, incluidos el texto y
+la secundaria tonal sobre el punto más fuerte del brillo. Los pares están en
+`docs/contrast-pairs.json`. El rojo como texto, ícono o contorno sobre negro da
+2.92:1, y el rojo sobre su tonal encima del brillo claro, 4.12:1: no se usan
+(D-2).
+
+## Diferencias deliberadas
+
+| Aquí                                                               | Lo que dirían las rules de `frontend-standards` | Por qué (ID en `docs/DECISIONS.md`) |
+| ------------------------------------------------------------------ | ----------------------------------------------- | ----------------------------------- |
+| Lo elegido lleva relleno rojo y, además, una señal que no es color | La acción marca lo elegido                      | D-2                                 |
+| La secundaria tonal lleva el texto en tinta normal                 | La secundaria es tonal en su color              | D-2                                 |
+| La información no tiene color propio: tinta normal e icono         | Cada estado tiene su color                      | D-2                                 |
+| En oscuro, el error va de relleno, con el icono en blanco          | Un aviso largo lleva el color en el icono       | D-2                                 |

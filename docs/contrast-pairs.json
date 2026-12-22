@@ -1,0 +1,256 @@
+[
+  {
+    "name": "Oscuro · on-primary sobre primary (botón)",
+    "fg": "#FFFFFF",
+    "bg": "#B30000"
+  },
+  {
+    "name": "Oscuro · destacado: on-primary sobre primary (anticipo)",
+    "fg": "#FFFFFF",
+    "bg": "#B30000"
+  },
+  {
+    "name": "Oscuro · secundaria tonal: texto sobre rojo al 20 %",
+    "fg": "rgba(255,255,255,0.87)",
+    "bg": "#240000"
+  },
+  {
+    "name": "Oscuro · secundaria tonal: texto sobre rojo al 20 % en superficie",
+    "fg": "rgba(255,255,255,0.87)",
+    "bg": "#2E0A0A"
+  },
+  {
+    "name": "Oscuro · secundaria tonal: texto sobre rojo al 20 % en el brillo",
+    "fg": "rgba(255,255,255,0.87)",
+    "bg": "#650000"
+  },
+  {
+    "name": "Oscuro · texto 0.87 sobre fondo",
+    "fg": "rgba(255,255,255,0.87)",
+    "bg": "#000000"
+  },
+  {
+    "name": "Oscuro · texto 0.7 sobre fondo",
+    "fg": "rgba(255,255,255,0.7)",
+    "bg": "#000000"
+  },
+  {
+    "name": "Oscuro · texto 0.6 sobre fondo",
+    "fg": "rgba(255,255,255,0.6)",
+    "bg": "#000000"
+  },
+  {
+    "name": "Oscuro · texto 0.87 sobre superficie",
+    "fg": "rgba(255,255,255,0.87)",
+    "bg": "#0D0D0D"
+  },
+  {
+    "name": "Oscuro · texto 0.7 sobre superficie",
+    "fg": "rgba(255,255,255,0.7)",
+    "bg": "#0D0D0D"
+  },
+  {
+    "name": "Oscuro · texto 0.6 sobre superficie",
+    "fg": "rgba(255,255,255,0.6)",
+    "bg": "#0D0D0D"
+  },
+  {
+    "name": "Oscuro · texto 0.87 sobre el pico del brillo rojo",
+    "fg": "rgba(255,255,255,0.87)",
+    "bg": "#510000"
+  },
+  {
+    "name": "Oscuro · texto 0.7 sobre el pico del brillo rojo",
+    "fg": "rgba(255,255,255,0.7)",
+    "bg": "#510000"
+  },
+  {
+    "name": "Oscuro · texto 0.6 sobre el pico del brillo rojo",
+    "fg": "rgba(255,255,255,0.6)",
+    "bg": "#510000"
+  },
+  {
+    "name": "Oscuro · borde de un campo (0.6) sobre fondo",
+    "fg": "rgba(255,255,255,0.6)",
+    "bg": "#000000",
+    "min": 3
+  },
+  {
+    "name": "Oscuro · anillo de foco sobre fondo",
+    "fg": "#FFFFFF",
+    "bg": "#000000",
+    "min": 3
+  },
+  {
+    "name": "Oscuro · éxito como texto sobre fondo",
+    "fg": "#34C67A",
+    "bg": "#000000"
+  },
+  {
+    "name": "Oscuro · éxito como texto sobre superficie",
+    "fg": "#34C67A",
+    "bg": "#0D0D0D"
+  },
+  {
+    "name": "Oscuro · on-success sobre success",
+    "fg": "#000000",
+    "bg": "#34C67A"
+  },
+  {
+    "name": "Oscuro · aviso como texto sobre fondo",
+    "fg": "#F2B84B",
+    "bg": "#000000"
+  },
+  {
+    "name": "Oscuro · aviso como texto sobre superficie",
+    "fg": "#F2B84B",
+    "bg": "#0D0D0D"
+  },
+  {
+    "name": "Oscuro · on-warning sobre warning",
+    "fg": "#000000",
+    "bg": "#F2B84B"
+  },
+  {
+    "name": "Oscuro · error: on-error sobre error (relleno)",
+    "fg": "#FFFFFF",
+    "bg": "#B30000"
+  },
+  {
+    "name": "Claro · on-primary sobre primary (botón)",
+    "fg": "#FFFFFF",
+    "bg": "#B30000"
+  },
+  {
+    "name": "Claro · acción como texto sobre fondo",
+    "fg": "#B30000",
+    "bg": "#FFFFFF"
+  },
+  {
+    "name": "Claro · acción como texto sobre superficie",
+    "fg": "#B30000",
+    "bg": "#F2F2F2"
+  },
+  {
+    "name": "Claro · acción como texto sobre el gris del brillo",
+    "fg": "#B30000",
+    "bg": "#D9D9D9"
+  },
+  {
+    "name": "Claro · secundaria tonal: texto sobre rojo al 12 %",
+    "fg": "rgba(0,0,0,0.87)",
+    "bg": "#F6E0E0"
+  },
+  {
+    "name": "Claro · secundaria tonal: texto sobre rojo al 12 % en superficie",
+    "fg": "rgba(0,0,0,0.87)",
+    "bg": "#EAD5D5"
+  },
+  {
+    "name": "Claro · secundaria tonal: texto sobre rojo al 12 % en el brillo",
+    "fg": "rgba(0,0,0,0.87)",
+    "bg": "#D4BFBF"
+  },
+  {
+    "name": "Claro · texto 0.87 sobre fondo",
+    "fg": "rgba(0,0,0,0.87)",
+    "bg": "#FFFFFF"
+  },
+  {
+    "name": "Claro · texto 0.7 sobre fondo",
+    "fg": "rgba(0,0,0,0.7)",
+    "bg": "#FFFFFF"
+  },
+  {
+    "name": "Claro · texto 0.6 sobre fondo",
+    "fg": "rgba(0,0,0,0.6)",
+    "bg": "#FFFFFF"
+  },
+  {
+    "name": "Claro · texto 0.87 sobre superficie",
+    "fg": "rgba(0,0,0,0.87)",
+    "bg": "#F2F2F2"
+  },
+  {
+    "name": "Claro · texto 0.7 sobre superficie",
+    "fg": "rgba(0,0,0,0.7)",
+    "bg": "#F2F2F2"
+  },
+  {
+    "name": "Claro · texto 0.6 sobre superficie",
+    "fg": "rgba(0,0,0,0.6)",
+    "bg": "#F2F2F2"
+  },
+  {
+    "name": "Claro · texto 0.87 sobre el gris del brillo",
+    "fg": "rgba(0,0,0,0.87)",
+    "bg": "#D9D9D9"
+  },
+  {
+    "name": "Claro · texto 0.7 sobre el gris del brillo",
+    "fg": "rgba(0,0,0,0.7)",
+    "bg": "#D9D9D9"
+  },
+  {
+    "name": "Claro · texto 0.6 sobre el gris del brillo",
+    "fg": "rgba(0,0,0,0.6)",
+    "bg": "#D9D9D9"
+  },
+  {
+    "name": "Claro · borde de un campo (0.6) sobre fondo",
+    "fg": "rgba(0,0,0,0.6)",
+    "bg": "#FFFFFF",
+    "min": 3
+  },
+  {
+    "name": "Claro · anillo de foco sobre fondo",
+    "fg": "#000000",
+    "bg": "#FFFFFF",
+    "min": 3
+  },
+  {
+    "name": "Claro · éxito como texto sobre fondo",
+    "fg": "#166536",
+    "bg": "#FFFFFF"
+  },
+  {
+    "name": "Claro · éxito como texto sobre el gris del brillo",
+    "fg": "#166536",
+    "bg": "#D9D9D9"
+  },
+  {
+    "name": "Claro · on-success sobre success",
+    "fg": "#FFFFFF",
+    "bg": "#166536"
+  },
+  {
+    "name": "Claro · aviso como texto sobre fondo",
+    "fg": "#7A4900",
+    "bg": "#FFFFFF"
+  },
+  {
+    "name": "Claro · aviso como texto sobre el gris del brillo",
+    "fg": "#7A4900",
+    "bg": "#D9D9D9"
+  },
+  {
+    "name": "Claro · on-warning sobre warning",
+    "fg": "#FFFFFF",
+    "bg": "#7A4900"
+  },
+  {
+    "name": "Claro · error como texto sobre fondo",
+    "fg": "#B30000",
+    "bg": "#FFFFFF"
+  },
+  {
+    "name": "Claro · error como texto sobre el gris del brillo",
+    "fg": "#B30000",
+    "bg": "#D9D9D9"
+  },
+  {
+    "name": "Claro · on-error sobre error",
+    "fg": "#FFFFFF",
+    "bg": "#B30000"
+  }
+]

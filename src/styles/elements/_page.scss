@@ -1,12 +1,25 @@
+// El fondo de la página se propaga al lienzo; el brillo y el grano van en una
+// capa fija por debajo del contenido, así nunca quedan encima del producto.
 body {
   min-block-size: 100dvh;
-  background: var(--color-surface);
+  background-color: var(--color-background);
   color: var(--color-text);
-  font-size: var(--font-size-md);
+  font-size: var(--font-size-base);
+}
+
+body::before {
+  position: fixed;
+  z-index: -1;
+  background:
+    var(--texture-grain), radial-gradient(140% 60% at 50% 110%, var(--color-glow), transparent 70%);
+  content: '';
+  inset: 0;
+  pointer-events: none;
 }
 
 a {
-  color: var(--color-accent);
+  color: var(--color-link);
+  text-underline-offset: 0.2em;
 }
 
 :focus-visible {

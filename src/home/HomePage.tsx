@@ -1,8 +1,8 @@
 export function HomePage() {
   return (
     <>
-      <h1>Wotafak Store</h1>
-      <p>La portada de la tienda está por hacer.</p>
+      <h1>Wotafak23 Boutique</h1>
+      <p>Sneakers exclusivos para tu estilo.</p>
     </>
   );
 }

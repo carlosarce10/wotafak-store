@@ -18,3 +18,42 @@ ID. Formato en `.claude/rules/docs.md`.
 - **Descartado:** la configuración de oxlint de la plantilla de Vite (dos
   reglas, que el preset ya trae más estrictas); sacar el estilo de Prettier del
   código con `prettier-style.mjs`, porque sólo había la plantilla de Vite.
+
+## D-2 · El rojo de la marca sólo de relleno sobre negro
+
+- **Fecha:** 2026-12-22
+- **Decisión:** el rojo es siempre `#B30000`. En el tema oscuro va sólo de
+  relleno con texto blanco (acción, lo elegido, el anticipo, el error) y como
+  brillo de fondo; nunca como texto, ícono ni contorno sobre negro. Ahí los
+  acentos, los enlaces y el foco van en blanco y el error se pinta de relleno.
+  Lo elegido lleva, además del relleno, una señal que no es color. En los dos
+  temas, la secundaria tonal lleva el texto en tinta normal y la información
+  no tiene color propio. En el claro, el rojo también puede ser texto.
+- **Por qué:** sobre negro da 2.92:1 y no llega ni al 3:1 de un ícono; blanco
+  sobre rojo y rojo sobre blanco dan 7.20:1; el rojo sobre su tonal encima del
+  brillo claro, 4.12:1 (`docs/contrast-pairs.json`).
+- **Descartado:** aclarar el rojo en oscuro, porque la marca lo quiere siempre
+  igual; el rojo más vivo de algunas campañas, que es de esas piezas.
+
+## D-3 · Tema oscuro de referencia y claro, según el sistema
+
+- **Fecha:** 2026-12-22
+- **Decisión:** dos temas. El oscuro sale del ambiente «noche» de los
+  carruseles (negro, brillo rojo desde abajo y grano) y es el de referencia; el
+  claro, del ambiente «estudio» (blanco que baja al gris de la marca). La página
+  sigue la preferencia del sistema con `light-dark()`.
+- **Por qué:** la marca es negra y los carruseles ya usan «noche»; «estudio»
+  existe en las mismas plantillas, así que el claro no inventa otra marca.
+- **Descartado:** sólo oscuro; un selector de tema en la página, que puede
+  llegar después si hace falta.
+
+## D-4 · Las fuentes de los carruseles, servidas desde el sitio
+
+- **Fecha:** 2026-12-22
+- **Decisión:** Anton, Montserrat (variable, con itálica), Space Mono y
+  Permanent Marker, desde los paquetes de Fontsource (OFL y Apache). El
+  navegador descarga cada una cuando la usa y sólo los caracteres que necesita.
+- **Por qué:** quien llega desde Instagram reconoce la misma marca, y servirlas
+  desde el sitio no le pide nada a Google.
+- **Descartado:** Anton con Inter, que pierde la continuidad con los
+  carruseles; Archivo, que cambia el titular de la marca.

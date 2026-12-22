@@ -1,25 +1,101 @@
-// Tokens provisionales y neutros, en los dos temas: la piel de verdad la define
-// /frontend-standards:skin en DESIGN.md.
+// La piel de Wotafak23 Boutique (DESIGN.md): el único archivo con valores de
+// color. Oscuro de referencia (ambiente «noche») y claro («estudio»); la página
+// sigue al sistema con light-dark() (DECISIONS → D-3). Contraste en
+// docs/contrast-pairs.json.
 :root {
   color-scheme: light dark;
 
-  // Color
-  --color-surface: light-dark(#fff, #141414);
-  --color-text: light-dark(#1a1a1a, #ededed);
-  --color-text-muted: light-dark(#5c5c5c, #a3a3a3);
-  --color-accent: light-dark(#0b5fd7, #7ab4ff);
-  --color-focus: light-dark(#0b5fd7, #7ab4ff);
+  // Acción y destacado: el rojo de la marca, siempre #B30000. Sobre negro no
+  // llega a 3:1: allí sólo va de relleno, con on-primary (D-2).
+  --color-primary: #b30000;
+  --color-on-primary: #fff;
+  // La tonal lleva el texto en --color-text: el rojo sobre ella no llega encima
+  // del brillo claro (4.12:1).
+  --color-primary-tonal: light-dark(
+    color-mix(in srgb, #b30000 12%, transparent),
+    color-mix(in srgb, #b30000 20%, transparent)
+  );
+  --color-highlight: var(--color-primary);
+  --color-on-highlight: var(--color-on-primary);
+
+  // Fondos y estructura
+  --color-background: light-dark(#fff, #000);
+  --color-surface: light-dark(#f2f2f2, #0d0d0d);
+  --color-structure: var(--color-background);
+  --color-glow: light-dark(#d9d9d9, color-mix(in srgb, #b30000 45%, transparent));
+
+  // Neutros: alfas del color de texto, nunca un gris suelto
+  --color-text: light-dark(rgb(0 0 0 / 87%), rgb(255 255 255 / 87%));
+  --color-text-medium: light-dark(rgb(0 0 0 / 70%), rgb(255 255 255 / 70%));
+  --color-text-muted: light-dark(rgb(0 0 0 / 60%), rgb(255 255 255 / 60%));
+  --color-text-disabled: light-dark(rgb(0 0 0 / 38%), rgb(255 255 255 / 38%));
+  --color-border: light-dark(rgb(0 0 0 / 12%), rgb(255 255 255 / 12%));
+  --color-subtle: light-dark(rgb(0 0 0 / 5%), rgb(255 255 255 / 5%));
+
+  // Enlaces y foco: en oscuro, en blanco, porque el rojo no llega
+  --color-link: light-dark(#b30000, #fff);
+  --color-focus: light-dark(#000, #fff);
+
+  // Estado. En oscuro, el error es un relleno con on-error (D-2)
+  --color-success: light-dark(#166536, #34c67a);
+  --color-on-success: light-dark(#fff, #000);
+  --color-warning: light-dark(#7a4900, #f2b84b);
+  --color-on-warning: light-dark(#fff, #000);
+  --color-error: #b30000;
+  --color-on-error: #fff;
+  --color-info: var(--color-text);
+
+  // Textura: el grano de película del ambiente «noche», siempre debajo del producto
+  --texture-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+
+  // Familias (se aplican sólo en elements/_typography.scss)
+  --font-display: 'Anton', impact, sans-serif;
+  --font-body: 'Montserrat Variable', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+  --font-accent: 'Permanent Marker', cursive;
+
+  // Tamaño de letra: 16 px de cuerpo y 12 px de mínimo (PRODUCT.md)
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.375rem;
+  --font-size-2xl: 1.75rem;
+  --font-size-3xl: 2.5rem;
+  --font-size-display: clamp(3.5rem, 2rem + 12vw, 9rem);
 
   // Espacio
+  --space-1: 0.25rem;
   --space-2: 0.5rem;
+  --space-3: 0.75rem;
   --space-4: 1rem;
   --space-6: 1.5rem;
   --space-8: 2rem;
+  --space-12: 3rem;
 
-  // Tamaño de letra
-  --font-size-md: 1rem;
-  --font-size-2xl: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
+  // Radios: pastillas como en los carruseles
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 999px;
 
-  // Maquetación
+  // Movimiento (.claude/rules/motion.md)
+  --motion-fast: 120ms;
+  --motion-exit: 140ms;
+  --motion-base: 180ms;
+  --motion-surface: 240ms;
+  --motion-ease: ease-out;
+  --motion-distance: 0.5rem;
+  --motion-scale: 0.98;
+
+  // Maquetación: 48 px de objetivo táctil (PRODUCT.md)
+  --target-size: 3rem;
   --page-max-width: 72rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-distance: 0;
+    --motion-scale: 1;
+  }
 }

@@ -1,8 +1,10 @@
-# Wotafak Store
+# Wotafak23 Boutique
 
 Catálogo en línea de Wotafak23 Boutique: sneakers y ropa streetwear que se
 piden por WhatsApp con la REF de cada modelo, sin precios ni tallas. Quién lo
 usa y en qué condiciones está en `PRODUCT.md`; cómo se ve, en `DESIGN.md`.
+**Nombres:** el visible es «Wotafak23 Boutique»; `wotafak-store` es sólo el
+nombre del repo.
 
 ## Stack
 
@@ -123,8 +125,7 @@ Rules de `.claude/rules/` (conjuntos en `.claude/standard.json`): diseño
 `pages`, `states`, `type`, `voice`, `bem`, `itcss`, `responsive`), código
 (`code`, `typescript`, `react-components`, `react-data`, `react-hooks`,
 `react-state`, `react-structure`, `react-forms`), pruebas (`tests`,
-`react-tests`) y `docs` · propias del proyecto (`project`): las demás de
-`.claude/rules/`.
+`react-tests`) y `docs` · propias del proyecto (`project`): `skin`.
 
 **Si una rule propia contradice una de `frontend-standards`, manda la propia.**
 En pruebas, sobre las dos manda `docs/TESTING.md`.

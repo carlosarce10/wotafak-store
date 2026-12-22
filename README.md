@@ -1,4 +1,4 @@
-# Wotafak Store
+# Wotafak23 Boutique
 
 Proyecto en React, TypeScript y Vite. Sigue el estándar
 [frontend-standards](https://github.com/carlosarce10/frontend-standards).

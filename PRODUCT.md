@@ -1,4 +1,4 @@
-# Wotafak Store · producto
+# Wotafak23 Boutique · producto
 
 Catálogo en línea de Wotafak23 Boutique, tienda mexicana de sneakers (sobre
 todo), gorras, playeras, bolsas y otra ropa, para quien sigue el streetwear.
@@ -36,19 +36,19 @@ Sólo compradores. La tienda no se administra desde aquí.
 
 Las rules de `frontend-standards` leen estos valores. Cámbialos aquí, no en el código.
 
-| Restricción          | Valor                     | Por qué                                                                         |
-| -------------------- | ------------------------- | ------------------------------------------------------------------------------- |
-| Cuerpo de texto      | 16 px                     | El de la plantilla, mientras no se sepa si hay vista cansada                    |
-| Letra mínima         | 12 px                     | Ídem                                                                            |
-| Objetivo táctil      | 48 px                     | Se usa en la calle y con prisa                                                  |
-| Anchos               | 360–1920 px               | El teléfono es el uso principal, desde 360 px                                   |
-| Diseño base          | Teléfono primero          | Se usa sobre todo en el teléfono (`CONFIG.mobileFirst` en Stylelint)            |
-| Temas                | Oscuro, de referencia     | La marca es negro con brillo rojo (ambiente «noche» de las publicaciones)       |
-| Encabezado de página | Admite acciones           | Buscar y filtrar por tipo y marca                                               |
-| Zona horaria         | America/Mexico_City, 24 h |                                                                                 |
-| Moneda               | MXN                       | El único monto visible es el anticipo                                           |
-| Idioma y tono        | Español, de tú            | Hype streetwear, frases cortas; la urgencia va en el drop, nunca en existencias |
-| Movimiento           | Normal                    |                                                                                 |
+| Restricción          | Valor                          | Por qué                                                                            |
+| -------------------- | ------------------------------ | ---------------------------------------------------------------------------------- |
+| Cuerpo de texto      | 16 px                          | El de la plantilla, mientras no se sepa si hay vista cansada                       |
+| Letra mínima         | 12 px                          | Ídem                                                                               |
+| Objetivo táctil      | 48 px                          | Se usa en la calle y con prisa                                                     |
+| Anchos               | 360–1920 px                    | El teléfono es el uso principal, desde 360 px                                      |
+| Diseño base          | Teléfono primero               | Se usa sobre todo en el teléfono (`CONFIG.mobileFirst` en Stylelint)               |
+| Temas                | Oscuro (de referencia) y claro | La marca es negra («noche» de las publicaciones); el claro sale de «estudio» (D-3) |
+| Encabezado de página | Admite acciones                | Buscar y filtrar por tipo y marca                                                  |
+| Zona horaria         | America/Mexico_City, 24 h      |                                                                                    |
+| Moneda               | MXN                            | El único monto visible es el anticipo                                              |
+| Idioma y tono        | Español, de tú                 | Hype streetwear, frases cortas; la urgencia va en el drop, nunca en existencias    |
+| Movimiento           | Normal                         |                                                                                    |
 
 ## Lo que no es
 

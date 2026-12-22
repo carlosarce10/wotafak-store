@@ -1,4 +1,4 @@
-# AGENTS.md — Wotafak Store
+# AGENTS.md — Wotafak23 Boutique
 
 Instrucciones para agentes de código que no son Claude Code (Codex y
 similares). **Las reglas están en `CLAUDE.md` y en `.claude/rules/`. Lee
