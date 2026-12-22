@@ -37,7 +37,9 @@ un commit aparte.
 2. Ningún contador de `docs/TECH-DEBT.md` sube. Los techos del CI nunca se suben
    para que algo pase.
 3. La pantalla, mirada en un navegador en los dos temas y al ancho más angosto
-   de `PRODUCT.md` (skill `/frontend-standards:review-screen`). jsdom no tiene
+   de `PRODUCT.md` (skill `/frontend-standards:review-screen`). El tema no sigue
+   al sistema (D-5): el claro se pone con el selector del pie o con
+   `localStorage['wotafak23:theme'] = 'light'` y recargando. jsdom no tiene
    `<canvas>`: las gráficas se verifican en un navegador real.
 4. Un bug arreglado lleva una prueba que falla sin el arreglo, comprobado
    quitando el arreglo.

@@ -43,7 +43,7 @@ Las rules de `frontend-standards` leen estos valores. Cámbialos aquí, no en el
 | Objetivo táctil      | 48 px                          | Se usa en la calle y con prisa                                                     |
 | Anchos               | 360–1920 px                    | El teléfono es el uso principal, desde 360 px                                      |
 | Diseño base          | Teléfono primero               | Se usa sobre todo en el teléfono (`CONFIG.mobileFirst` en Stylelint)               |
-| Temas                | Oscuro (de referencia) y claro | La marca es negra («noche» de las publicaciones); el claro sale de «estudio» (D-3) |
+| Temas                | Oscuro primero; claro a elegir | La marca es negra («noche» de las publicaciones); el claro sale de «estudio» (D-5) |
 | Encabezado de página | Admite acciones                | Buscar y filtrar por tipo y marca                                                  |
 | Zona horaria         | America/Mexico_City, 24 h      |                                                                                    |
 | Moneda               | MXN                            | El único monto visible es el anticipo                                              |

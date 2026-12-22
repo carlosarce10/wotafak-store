@@ -1,9 +1,9 @@
 // La piel de Wotafak23 Boutique (DESIGN.md): el único archivo con valores de
-// color. Oscuro de referencia (ambiente «noche») y claro («estudio»); la página
-// sigue al sistema con light-dark() (DECISIONS → D-3). Contraste en
-// docs/contrast-pairs.json.
+// color. Oscuro por defecto (ambiente «noche») y claro («estudio») con el
+// selector, que pone data-theme en <html> (DECISIONS → D-5); light-dark() sigue
+// a color-scheme. Contraste en docs/contrast-pairs.json.
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;
 
   // Acción y destacado: el rojo de la marca, siempre #B30000. Sobre negro no
   // llega a 3:1: allí sólo va de relleno, con on-primary (D-2).
@@ -91,6 +91,10 @@
   // Maquetación: 48 px de objetivo táctil (PRODUCT.md)
   --target-size: 3rem;
   --page-max-width: 72rem;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
 }
 
 @media (prefers-reduced-motion: reduce) {

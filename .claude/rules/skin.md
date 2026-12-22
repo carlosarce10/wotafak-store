@@ -40,4 +40,7 @@ Cómo se aplican aquí los roles de `color.md`. Los valores viven en
   debajo de todo. **Nada va encima del producto**: ni texto, ni logo, ni
   pastillas.
 - **Íconos de redes:** Simple Icons, en el color del texto.
-- **Excepciones decididas:** D-2 (rojo sobre negro), D-3 (temas) y D-4 (fuentes).
+- **Temas:** oscuro por defecto; `data-theme="light"` en `<html>` pone el claro
+  (D-5). Un componente pinta sólo con tokens, nunca según el tema; el único
+  que lo lee es `ThemeSwitch`.
+- **Excepciones decididas:** D-2 (rojo sobre negro), D-4 (fuentes) y D-5 (temas).

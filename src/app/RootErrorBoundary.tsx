@@ -1,4 +1,5 @@
 import { isRouteErrorResponse, Link, useRouteError } from 'react-router';
+import { AppShell } from './AppShell';
 
 // Sin él, un error de render deja la página en blanco.
 export function RootErrorBoundary() {
@@ -6,7 +7,7 @@ export function RootErrorBoundary() {
   const notFound = isRouteErrorResponse(error) && error.status === 404;
 
   return (
-    <main className="l-page">
+    <AppShell>
       <h1>{notFound ? 'Esta página no existe' : 'Algo salió mal'}</h1>
       <p>
         {notFound
@@ -14,6 +15,6 @@ export function RootErrorBoundary() {
           : 'Recarga la página. Si vuelve a pasar, inténtalo más tarde.'}
       </p>
       <Link to="/">Ir al inicio</Link>
-    </main>
+    </AppShell>
   );
 }

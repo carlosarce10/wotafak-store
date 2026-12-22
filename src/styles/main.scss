@@ -18,5 +18,15 @@
 }
 
 @layer objects {
+  @include meta.load-css('objects/app');
   @include meta.load-css('objects/page');
+  @include meta.load-css('objects/footer');
+}
+
+@layer components {
+  @include meta.load-css('components/segmented');
+}
+
+@layer utilities {
+  @include meta.load-css('utilities/sr-only');
 }

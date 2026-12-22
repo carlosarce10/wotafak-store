@@ -1,0 +1,12 @@
+// Fuera de la vista, pero al alcance del teclado y del lector de pantalla.
+.u-sr-only {
+  position: absolute;
+  overflow: hidden;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -67,9 +67,10 @@ motion:
 
 La de las publicaciones de Wotafak23 en Instagram y Facebook, llevada a la web:
 los cuatro colores del logo (negro, blanco, el rojo `#B30000` y el gris
-`#D9D9D9`), el ambiente «noche» de los carruseles y sus fuentes. El tema claro
-sale de su ambiente «estudio»: blanco que baja al gris de la marca, con el mismo
-rojo. Los valores de arriba los copia el archivo de tokens; si no cuadran, manda
+`#D9D9D9`), el ambiente «noche» de los carruseles y sus fuentes. La página abre
+en oscuro; el tema claro, que sale de su ambiente «estudio» (blanco que baja al
+gris de la marca, con el mismo rojo), se elige con el control «Tema» del pie
+(D-5). Los valores de arriba los copia el archivo de tokens; si no cuadran, manda
 el archivo de tokens y este documento se corrige.
 
 ## Roles
@@ -124,8 +125,8 @@ Sin campos de fecha: la tienda no pide fechas.
 ## Contraste
 
 Comprobado con `contrast.mjs` (skill `/frontend-standards:skin`) el
-2026-12-22: 50 de 50 pares llegan a AA en los dos temas, incluidos el texto y
-la secundaria tonal sobre el punto más fuerte del brillo. Los pares están en
+2026-12-22: 52 de 52 pares llegan a AA en los dos temas, incluidos el texto,
+el anillo de foco y la secundaria tonal sobre el punto más fuerte del brillo. Los pares están en
 `docs/contrast-pairs.json`. El rojo como texto, ícono o contorno sobre negro da
 2.92:1, y el rojo sobre su tonal encima del brillo claro, 4.12:1: no se usan
 (D-2).

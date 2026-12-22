@@ -38,6 +38,7 @@ ID. Formato en `.claude/rules/docs.md`.
 ## D-3 · Tema oscuro de referencia y claro, según el sistema
 
 - **Fecha:** 2026-12-22
+- **Estado:** reemplazada por D-5, que quita el seguir al sistema.
 - **Decisión:** dos temas. El oscuro sale del ambiente «noche» de los
   carruseles (negro, brillo rojo desde abajo y grano) y es el de referencia; el
   claro, del ambiente «estudio» (blanco que baja al gris de la marca). La página
@@ -57,3 +58,20 @@ ID. Formato en `.claude/rules/docs.md`.
   desde el sitio no le pide nada a Google.
 - **Descartado:** Anton con Inter, que pierde la continuidad con los
   carruseles; Archivo, que cambia el titular de la marca.
+
+## D-5 · Oscuro por defecto, con selector para el claro
+
+- **Fecha:** 2026-12-22
+- **Decisión:** la página abre siempre en el tema oscuro, aunque el sistema
+  esté en claro. El claro se elige con el control «Tema» del pie
+  (Oscuro / Claro), que pone `data-theme="light"` en `<html>` y lo guarda en
+  `localStorage` (`wotafak23:theme`). Un script en `index.html` lo aplica antes
+  del primer pintado. Los tokens no cambian: `light-dark()` sigue a
+  `color-scheme`, que es `dark` salvo con `data-theme="light"`. Reemplaza a
+  D-3 en cómo se elige el tema; los dos temas siguen siendo los mismos.
+- **Por qué:** la marca es negra y quien llega desde los carruseles espera la
+  noche; con el teléfono en claro, la tienda no debe abrir en blanco. El claro
+  queda para quien lo prefiera, y se recuerda entre visitas.
+- **Descartado:** seguir al sistema (D-3); un tercer valor «Sistema» en el
+  selector, que vuelve a abrir en blanco con el teléfono en claro; guardar el
+  tema en la URL, porque es de la persona y no de la pantalla.

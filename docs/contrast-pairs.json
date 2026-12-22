@@ -82,6 +82,12 @@
     "min": 3
   },
   {
+    "name": "Oscuro · anillo de foco sobre el pico del brillo rojo",
+    "fg": "#FFFFFF",
+    "bg": "#510000",
+    "min": 3
+  },
+  {
     "name": "Oscuro · éxito como texto sobre fondo",
     "fg": "#34C67A",
     "bg": "#000000"
@@ -206,6 +212,12 @@
     "name": "Claro · anillo de foco sobre fondo",
     "fg": "#000000",
     "bg": "#FFFFFF",
+    "min": 3
+  },
+  {
+    "name": "Claro · anillo de foco sobre el gris del brillo",
+    "fg": "#000000",
+    "bg": "#D9D9D9",
     "min": 3
   },
   {

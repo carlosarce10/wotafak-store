@@ -5,6 +5,14 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Wotafak23 Boutique</title>
+    <!-- El claro guardado se aplica antes de pintar, sin parpadeo (DECISIONS → D-5). -->
+    <script>
+      try {
+        if (localStorage.getItem('wotafak23:theme') === 'light') {
+          document.documentElement.dataset.theme = 'light';
+        }
+      } catch {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

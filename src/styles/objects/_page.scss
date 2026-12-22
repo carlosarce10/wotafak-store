@@ -1,6 +1,7 @@
 // El marco de cada pantalla: ancho máximo centrado y aire alrededor.
 .l-page {
   display: grid;
+  align-content: start;
   gap: var(--space-4);
   inline-size: min(100% - var(--space-8), var(--page-max-width));
   margin-inline: auto;
