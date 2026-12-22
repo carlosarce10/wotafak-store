@@ -1,0 +1,5 @@
+{
+  "estandar": "frontend-standards",
+  "version": "0.2.4",
+  "reglas": ["common", "ux", "bemit", "typescript", "react", "react-forms"]
+}

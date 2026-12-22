@@ -1,0 +1,4 @@
+# Llegan tal cual de frontend-standards: formateadas, sync-rules las vería
+# cambiadas en cada sincronización.
+.claude/rules/
+package-lock.json
