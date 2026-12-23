@@ -1,0 +1,16 @@
+// El logo con el nombre de la tienda, que es el enlace al inicio.
+.c-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: var(--target-size);
+  color: var(--color-text);
+  font-size: var(--font-size-xl);
+  line-height: 1;
+  text-decoration: none;
+
+  &__logo {
+    inline-size: var(--logo-size);
+    block-size: var(--logo-size);
+  }
+}

@@ -1,0 +1,21 @@
+// El encabezado del sitio: el logo al centro (D-8), con el menú a un lado y el
+// WhatsApp al otro. Es la referencia del menú desplegado, que ocupa todo el ancho.
+.l-header {
+  position: relative;
+  border-block-end: 1px solid var(--color-border);
+  background-color: var(--color-structure);
+
+  &__bar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: var(--space-2);
+    inline-size: min(100% - var(--space-8), var(--page-max-width));
+    margin-inline: auto;
+    padding-block: var(--space-2);
+
+    > :last-child {
+      justify-self: end;
+    }
+  }
+}

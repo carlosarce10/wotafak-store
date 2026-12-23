@@ -118,3 +118,37 @@ ID. Formato en `.claude/rules/docs.md`.
     que se vea mejor».
 - **Descartado:** un solo archivo con todo el historial, que crece sin fin; la
   semana del reloj; la miniatura de 480 px del plan.
+
+## D-8 · Las vistas parten del lienzo «Drop Semanal», con la piel del proyecto
+
+- **Fecha:** 2026-12-22
+- **Decisión:** el acomodo de las pantallas sale del lienzo de Carlos,
+  «Wotafak23 — Drop Semanal» (artefacto
+  `44661440-3661-4e2a-9d0b-a736466cf129`, `project/Home.dc.html`), y el color,
+  la letra y los textos, de `DESIGN.md` y `PRODUCT.md`. De ahí vienen la barra
+  de aviso, el encabezado con el logo al centro y el pie en columnas. Lo que
+  cambia al pasarlo a la tienda:
+
+  | En el lienzo                                                  | En la tienda                                                         | Por qué                                                            |
+  | ------------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------ |
+  | Blanco, `#141414` y Archivo                                   | Los tokens: oscuro por defecto, Anton y Montserrat                   | D-4 y D-5                                                          |
+  | Precio y etiquetas «Agotado» y «Apartado»                     | Sólo la REF                                                          | `PRODUCT.md`: ni precios ni existencias                            |
+  | Buscador, «Mi cuenta» y «Mis apartados»                       | «Pedir por WhatsApp»                                                 | Sin cuentas ni carrito; buscar espera a que haya tipo y marca      |
+  | Newsletter con correo                                         | «Entérate primero», con el botón al grupo de WhatsApp                | Sin backend, y el grupo ya es ese canal                            |
+  | Títulos encima de las fotos                                   | El título va debajo                                                  | `skin.md`: nada encima del producto                                |
+  | Letras de 9 a 11 px                                           | 12 px como mínimo                                                    | `PRODUCT.md`                                                       |
+  | Pensado a 1400 px                                             | Teléfono primero, desde 360 px                                       | `PRODUCT.md`                                                       |
+  | «Envíos a todo México», «abonas a tu ritmo», «antes de Reyes» | Lo de `src/lib/shop.ts`                                              | Carlos: no son ciertos, o son de temporada                         |
+  | Encabezado de página sin icono                                | Igual: la navegación tampoco lleva iconos (`pages.md` pide el mismo) | El lienzo es tipográfico, y un icono por sección no ayuda a elegir |
+
+  El anticipo de $300 va en la barra de aviso, que está en todas las pantallas:
+  es su cifra destacada, y ninguna la repite en otra pastilla. En el teléfono la
+  navegación es un menú, y el WhatsApp, sólo su icono: a 360 px no caben con el
+  logo en un renglón.
+
+- **Por qué:** Carlos pidió partir de su diseño «con el Design del proyecto». El
+  lienzo es anterior a `PRODUCT.md` y a la piel, así que donde chocan mandan
+  ellos.
+- **Descartado:** el logo arriba a la izquierda, como decía la piel; copiar los
+  colores y las fuentes del lienzo; un menú que tapa toda la pantalla, que para
+  cuatro enlaces pide atrapar el foco sin ganar nada.

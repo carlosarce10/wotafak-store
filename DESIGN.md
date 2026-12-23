@@ -76,23 +76,24 @@ el archivo de tokens y este documento se corrige.
 
 ## Roles
 
-| Rol               | Token o clase                                         | Uso                                                                 |
-| ----------------- | ----------------------------------------------------- | ------------------------------------------------------------------- |
-| Acción principal  | `--color-primary` con `--color-on-primary`            | Relleno rojo con texto blanco: «Pedir por WhatsApp»                 |
-| Acción secundaria | `--color-primary-tonal` con `--color-text`            | Junto a la principal, con el texto en tinta normal (D-2)            |
-| Estructura        | `--color-structure` y `--color-border`                | Encabezado y menú, separados por un borde                           |
-| Cifra destacada   | `--color-highlight` con `--color-on-highlight`        | El anticipo («Aparta con $300»), en pastilla roja. Una por pantalla |
-| Estado            | `--color-success`, `--color-warning`, `--color-error` | Sólo estado, siempre con icono o texto                              |
-| Información       | `--color-info` (la tinta normal)                      | Con su icono; no tiene color propio                                 |
-| Enlace            | `--color-link`                                        | Rojo en claro y blanco en oscuro, siempre subrayado                 |
+| Rol               | Token o clase                                         | Uso                                                                                |
+| ----------------- | ----------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Acción principal  | `--color-primary` con `--color-on-primary`            | Relleno rojo con texto blanco: «Pedir por WhatsApp»                                |
+| Acción secundaria | `--color-primary-tonal` con `--color-text`            | Junto a la principal, con el texto en tinta normal (D-2)                           |
+| Estructura        | `--color-structure` y `--color-border`                | Encabezado y menú, separados por un borde                                          |
+| Cifra destacada   | `--color-highlight` con `--color-on-highlight`        | El anticipo («Aparta con $300»), en la barra de aviso y en ningún otro sitio (D-8) |
+| Estado            | `--color-success`, `--color-warning`, `--color-error` | Sólo estado, siempre con icono o texto                                             |
+| Información       | `--color-info` (la tinta normal)                      | Con su icono; no tiene color propio                                                |
+| Enlace            | `--color-link`                                        | Rojo en claro y blanco en oscuro, siempre subrayado                                |
 
 ## Marca
 
 - **El rojo es siempre `#B30000`.** El más vivo de algunas campañas (Buen Fin,
   vacantes) no entra en la web.
 - **Logo:** PNG con fondo transparente (`logo.png` del material de la marca;
-  `logo-wtf.png` trae fondo blanco). Arriba a la izquierda, sin deformarse y
-  nunca sobre el rojo.
+  `logo-wtf.png` trae fondo blanco). Al centro del encabezado (D-8), sin
+  deformarse y nunca sobre el rojo. La web usa el círculo recortado en WebP
+  (`src/app/logo.webp`).
 - **El patrón de «23» girados** es un recurso propio: va en franjas o fondos,
   nunca detrás de texto que se tenga que leer ni encima del producto.
 - **Nada va encima del producto:** ni texto, ni logo, ni pastillas, ni el
@@ -107,8 +108,24 @@ Las de los carruseles, servidas desde el sitio con Fontsource (D-4):
   gigante usa `--font-size-display`.
 - **Montserrat** para todo lo demás, desde 500; la itálica, para remates.
 - **Space Mono** Bold para la REF de cada modelo, siempre en `<data value>`.
+- **El nombre de la tienda** junto al logo, en `<b>`: es Anton sin ser un título.
 - **Permanent Marker** sólo para un acento de brocha («Semana 52»), nunca para
   texto que haya que leer.
+
+## Composición
+
+El acomodo sale del lienzo «Wotafak23 — Drop Semanal»; qué cambia al pasarlo a
+la tienda y por qué está en D-8.
+
+- **Barra de aviso** arriba de todo, en rojo y en versalitas de 12 px: el
+  anticipo y cuándo llega lo que se pide.
+- **Encabezado** en un renglón: la navegación, el logo con el nombre al centro y
+  «Pedir por WhatsApp». Hasta `lg` (72 em) la navegación es un menú que se
+  despliega debajo, de lado a lado, y el WhatsApp queda en su icono.
+- **Pie** en columnas (Soporte, Más información, Comunidad y Entérate primero),
+  transparente para que se vea el brillo de abajo; al final, el logo, la línea
+  legal y el selector de tema.
+- **Rejillas de foto** con 2 px de separación y el pie debajo de cada foto.
 
 ## Componentes de la casa
 
@@ -157,3 +174,4 @@ el anillo de foco y la secundaria tonal sobre el punto más fuerte del brillo. L
 | La secundaria tonal lleva el texto en tinta normal                 | La secundaria es tonal en su color              | D-2                                 |
 | La información no tiene color propio: tinta normal e icono         | Cada estado tiene su color                      | D-2                                 |
 | En oscuro, el error va de relleno, con el icono en blanco          | Un aviso largo lleva el color en el icono       | D-2                                 |
+| El encabezado de página va sin icono, como la navegación           | El mismo icono que en el menú (`pages.md`)      | D-8                                 |

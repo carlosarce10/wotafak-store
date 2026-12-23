@@ -1,6 +1,8 @@
-// Botones (buttons.md): la principal con relleno rojo y la de apoyo, sólo
-// texto. Los dos con el objetivo táctil de PRODUCT.md. Ocupado, muestra la
-// carga en sí mismo.
+// Botones (buttons.md): la principal con relleno rojo, la secundaria tonal y la
+// de apoyo, sólo texto. Todos con el objetivo táctil de PRODUCT.md. Ocupado,
+// muestra la carga en sí mismo.
+@use '../tools/breakpoints' as *;
+
 .c-button {
   display: inline-flex;
   align-items: center;
@@ -21,10 +23,33 @@
     color: var(--color-on-primary);
   }
 
+  &--secondary {
+    background-color: var(--color-primary-tonal);
+  }
+
   &--support {
     padding-inline: var(--space-4);
     text-decoration: underline;
     text-underline-offset: 0.2em;
+  }
+
+  // En el teléfono, sólo el icono: el nombre lo lleva `aria-label`.
+  &--compact {
+    inline-size: var(--target-size);
+    padding-inline: 0;
+
+    @include from(lg) {
+      inline-size: auto;
+      padding-inline: var(--space-6);
+    }
+  }
+
+  &--compact &__label {
+    display: none;
+
+    @include from(lg) {
+      display: inline;
+    }
   }
 
   &[aria-busy='true'] {

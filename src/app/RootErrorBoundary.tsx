@@ -1,4 +1,5 @@
 import { isRouteErrorResponse, Link, useRouteError } from 'react-router';
+import { PageHeader } from '@/ui/PageHeader';
 import { AppShell } from './AppShell';
 
 // Sin él, un error de render deja la página en blanco.
@@ -8,13 +9,22 @@ export function RootErrorBoundary() {
 
   return (
     <AppShell>
-      <h1>{notFound ? 'Esta página no existe' : 'Algo salió mal'}</h1>
-      <p>
-        {notFound
-          ? 'Revisa la dirección o vuelve al inicio.'
-          : 'Recarga la página. Si vuelve a pasar, inténtalo más tarde.'}
-      </p>
-      <Link to="/">Ir al inicio</Link>
+      {notFound ? (
+        <PageHeader
+          title="Esta página no existe"
+          description="Revisa la dirección o vuelve al inicio."
+        />
+      ) : (
+        <PageHeader
+          title="Algo salió mal"
+          description="Recarga la página. Si vuelve a pasar, inténtalo más tarde."
+        />
+      )}
+      <div>
+        <Link className="c-button c-button--support" to="/">
+          Ir al inicio
+        </Link>
+      </div>
     </AppShell>
   );
 }
