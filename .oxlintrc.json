@@ -160,7 +160,7 @@
     // Una funcionalidad importa api, ui y lib; nunca app ni otra funcionalidad.
     // Con cada funcionalidad nueva, su override y su nombre en los de las demás.
     {
-      "files": ["src/home/**"],
+      "files": ["src/catalog/**"],
       "rules": {
         "no-restricted-imports": [
           "error",

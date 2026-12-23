@@ -93,7 +93,7 @@ _Cómo:_ la IA lista los bugs de producción del gestor de tickets (si están et
 _Optimiza:_ mandar cada cosa a la capa más barata que la cubra.
 _Cómo:_ clasificar los módulos de `src/`. Lógica: utilidades, composables o hooks, stores, transformaciones de datos. Conexión: vistas, layouts y wrappers de librerías.
 
-- **Respuesta:** Lógica: `src/lib/`, `src/api/http.ts`, los esquemas de `src/api/catalog.ts` y `src/ui/useSkeleton.ts`. Conexión: `src/app/`, `src/home/HomePage.tsx` (que además decide el orden de los estados) y el resto de `src/ui/`.
+- **Respuesta:** Lógica: `src/lib/`, `src/api/http.ts`, los esquemas de `src/api/catalog.ts` y `src/ui/useSkeleton.ts`. Conexión: `src/app/`, `src/catalog/HomePage.tsx` (que además decide el orden de los estados) y el resto de `src/ui/`.
 - **Evidencia:** lectura de `src/`.
 - **Certeza:** alta.
 
@@ -103,7 +103,7 @@ _Optimiza:_ menos falsas alarmas.
 _Cómo:_ buscar en las pruebas existentes accesos a detalles internos: la instancia del componente (`wrapper.vm`), espías sobre métodos internos, snapshots grandes de HTML y selectores por clase CSS.
 
 - **Respuesta:** Ninguna por refactor interno: no hay snapshots, espías ni selectores por clase. Una prueba de `HomePage` sí conoce la llave de caché `['catalog', …]`, para forzar una actualización.
-- **Evidencia:** `src/home/HomePage.test.tsx`.
+- **Evidencia:** `src/catalog/HomePage.test.tsx`.
 - **Certeza:** alta.
 
 #### P6 · Si meto un bug a propósito, ¿cuántas pruebas fallan? `🤖`
