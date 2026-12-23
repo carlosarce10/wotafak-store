@@ -3,6 +3,15 @@
 Una entrada por integración en `main`, la más reciente arriba. Formato en la
 `.claude/rules/docs.md`.
 
+## 2026-12-22 · El marco de la tienda (feat/app-shell)
+
+- Toda pantalla lleva la barra del anticipo, el encabezado con menú, logo y
+  «Pedir por WhatsApp», y un pie con soporte, redes y el grupo (D-8).
+- En el teléfono la navegación es un menú; se maneja con teclado y hay un atajo
+  para saltar al contenido.
+- El logo de la tienda es el icono de la pestaña, y cada pantalla pone su título.
+- Drops anteriores, Cómo apartar y Contacto abren una página provisional (I-3).
+
 ## 2026-12-22 · Primeras pruebas automáticas (test/vitest-setup)
 
 - Vitest, Testing Library y MSW: 22 pruebas del catálogo, el inicio y los
