@@ -182,7 +182,38 @@
             ],
             "patterns": [
               {
-                "regex": "^@/app(/|$)",
+                "regex": "^@/(app|info)(/|$)",
+                "message": "Una funcionalidad no importa app ni otras funcionalidades. Ver .claude/rules/react-structure.md."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/info/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "paths": [
+              {
+                "name": "react",
+                "importNames": ["forwardRef"],
+                "message": "ref es una prop: no uses forwardRef. Ver .claude/rules/react-components.md."
+              },
+              {
+                "name": "react-router-dom",
+                "message": "Importa de react-router: react-router-dom ya no existe."
+              },
+              {
+                "name": "react-aria-components",
+                "message": "Sólo la carpeta de UI importa React Aria: usa su envoltorio. Ver .claude/rules/react-aria.md."
+              }
+            ],
+            "patterns": [
+              {
+                "regex": "^@/(app|catalog)(/|$)",
                 "message": "Una funcionalidad no importa app ni otras funcionalidades. Ver .claude/rules/react-structure.md."
               }
             ]

@@ -1,0 +1,13 @@
+// Teléfono primero: cada punto suma estilos desde un ancho mínimo.
+@use 'sass:map';
+@use '../settings/breakpoints' as *;
+
+@mixin from($name) {
+  @if not map.has-key($breakpoints, $name) {
+    @error 'No existe el punto de quiebre «#{$name}».';
+  }
+
+  @media (min-width: map.get($breakpoints, $name)) {
+    @content;
+  }
+}

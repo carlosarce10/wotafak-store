@@ -1,20 +1,42 @@
-import { createBrowserRouter } from 'react-router';
+import { createBrowserRouter, type RouteObject } from 'react-router';
 import { RootErrorBoundary } from './RootErrorBoundary';
 import { RootLayout } from './RootLayout';
 
-// Cada pantalla, diferida en su ruta y con export con nombre.
-export const router = createBrowserRouter([
-  {
-    path: '/',
-    Component: RootLayout,
-    ErrorBoundary: RootErrorBoundary,
-    children: [
-      {
-        index: true,
-        lazy: {
-          Component: async () => (await import('@/catalog/HomePage')).HomePage,
+// Cada pantalla, diferida en su ruta y con export con nombre. Es una función
+// porque el router vacía el `lazy` de cada ruta al cargarla: dos routers, como
+// en las pruebas, no pueden compartir los mismos objetos.
+export function createRoutes(): RouteObject[] {
+  return [
+    {
+      path: '/',
+      Component: RootLayout,
+      ErrorBoundary: RootErrorBoundary,
+      children: [
+        {
+          index: true,
+          lazy: {
+            Component: async () => (await import('@/catalog/HomePage')).HomePage,
+          },
         },
+        comingSoon('drops', 'Drops anteriores', 'Todo lo que ha llegado, semana por semana.'),
+        comingSoon('como-pedir', 'Cómo apartar', 'Cómo pedir tu modelo y apartarlo con anticipo.'),
+        comingSoon('contacto', 'Contacto', 'Dónde encontrarnos y cómo escribirnos.'),
+      ],
+    },
+  ];
+}
+
+export const router = createBrowserRouter(createRoutes());
+
+// TODO(I-3): cada una cambia por su pantalla; la tienda no se publica con ellas.
+function comingSoon(path: string, title: string, description: string): RouteObject {
+  return {
+    path,
+    lazy: {
+      element: async () => {
+        const { ComingSoonPage } = await import('@/info/ComingSoonPage');
+        return <ComingSoonPage title={title} description={description} />;
       },
-    ],
-  },
-]);
+    },
+  };
+}

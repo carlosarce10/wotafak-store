@@ -64,6 +64,9 @@
   --font-size-3xl: 2.5rem;
   --font-size-display: clamp(3.5rem, 2rem + 12vw, 9rem);
 
+  // Las versalitas del aviso y del menú, con aire entre letras
+  --letter-spacing-caps: 0.06em;
+
   // Espacio. El de 2 px separa las fotos de una rejilla, casi pegadas.
   --space-hairline: 0.125rem;
   --space-1: 0.25rem;
@@ -94,6 +97,11 @@
   // Maquetación: 48 px de objetivo táctil (PRODUCT.md)
   --target-size: 3rem;
   --page-max-width: 72rem;
+  --logo-size: 2.5rem;
+
+  // Apilado: lo que se despliega va sobre la pantalla, y el atajo, sobre todo
+  --layer-menu: 1;
+  --layer-skip-link: 2;
 }
 
 :root[data-theme='light'] {

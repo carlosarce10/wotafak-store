@@ -111,7 +111,7 @@ _Cómo:_ buscar en las pruebas existentes accesos a detalles internos: la instan
 _Optimiza:_ detectar pruebas decorativas.
 _Cómo:_ correr mutation testing (Stryker) en 1 o 2 módulos críticos. La versión manual: cambiar una condición, correr las pruebas y revertir.
 
-- **Respuesta:** 12 de 12 bugs puestos a mano dejaron la suite en rojo: el reintento (2), conservar los datos (2), el botón ocupado, la zona de las fechas, los tiempos del esqueleto (2), el contrato (2), el mensaje de WhatsApp y el singular. No se corrió Stryker, y nada mide la tarjeta (`srcSet`, acomodo de la foto) ni `ThemeSwitch`.
+- **Respuesta:** 22 de 22 bugs puestos a mano dejaron la suite en rojo. En el catálogo, 12: el reintento (2), conservar los datos (2), el botón ocupado, la zona de las fechas, los tiempos del esqueleto (2), el contrato (2), el mensaje de WhatsApp y el singular. En el marco, 10: el menú (5), las rutas (2), la pregunta de WhatsApp, el título de la pestaña y los pesos. No se corrió Stryker, y nada mide la tarjeta (`srcSet`, acomodo de la foto) ni `ThemeSwitch`.
 - **Evidencia:** cada cambio se corrió con `vitest run` y se revirtió, el 2026-12-22.
 - **Certeza:** alta en lo probado; media en el resto.
 

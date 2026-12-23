@@ -1,0 +1,15 @@
+// El atajo para quien navega con teclado: sólo se ve con el foco, encima del encabezado.
+.c-skip-link {
+  position: absolute;
+  z-index: var(--layer-skip-link);
+  inset-block-start: var(--space-2);
+  inset-inline-start: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-structure);
+  font-weight: 600;
+
+  &:not(:focus) {
+    clip-path: inset(50%);
+  }
+}

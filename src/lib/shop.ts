@@ -22,3 +22,13 @@ export const HELP_MESSAGE = 'Hola, vengo de la tienda. ¿Me ayudas a encontrar u
 export function orderMessage(ref: string): string {
   return `Hola, me interesa la REF ${ref}. ¿Me confirmas talla y disponibilidad?`;
 }
+
+/** Lo que se pregunta por WhatsApp después de pedir, con su mensaje ya escrito. */
+export const SUPPORT_TOPICS = [
+  { label: 'Estado de mi apartado', message: 'Hola, quiero saber cómo va mi apartado.' },
+  { label: 'Entregas', message: 'Hola, tengo una duda sobre la entrega.' },
+  {
+    label: 'Cambios y devoluciones',
+    message: 'Hola, tengo una duda sobre cambios y devoluciones.',
+  },
+] as const;

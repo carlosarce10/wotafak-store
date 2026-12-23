@@ -1,0 +1,6 @@
+// Un icono junto a su texto, del tamaño de la letra y sin encogerse.
+.c-icon {
+  flex: none;
+  inline-size: 1.25em;
+  block-size: 1.25em;
+}

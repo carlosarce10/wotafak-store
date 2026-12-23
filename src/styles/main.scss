@@ -19,6 +19,7 @@
 
 @layer objects {
   @include meta.load-css('objects/app');
+  @include meta.load-css('objects/header');
   @include meta.load-css('objects/page');
   @include meta.load-css('objects/footer');
   @include meta.load-css('objects/stack');
@@ -26,6 +27,12 @@
 }
 
 @layer components {
+  @include meta.load-css('components/icon');
+  @include meta.load-css('components/skip-link');
+  @include meta.load-css('components/announcement');
+  @include meta.load-css('components/brand');
+  @include meta.load-css('components/nav');
+  @include meta.load-css('components/link-group');
   @include meta.load-css('components/segmented');
   @include meta.load-css('components/button');
   @include meta.load-css('components/heading');

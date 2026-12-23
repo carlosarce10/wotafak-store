@@ -1,0 +1,87 @@
+// La navegación del sitio. En el teléfono, un botón despliega la lista debajo
+// del encabezado, de lado a lado; desde `lg`, la lista es una fila y no hay
+// botón. La página actual va en tinta plena y subrayada, sin relleno (skin.md).
+@use '../tools/breakpoints' as *;
+
+.c-nav {
+  &__toggle {
+    display: inline-grid;
+    place-items: center;
+    inline-size: var(--target-size);
+    block-size: var(--target-size);
+    // El icono, no su botón, queda al margen de la página.
+    margin-inline-start: calc(-1 * var(--space-3));
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-text);
+    cursor: pointer;
+
+    @include from(lg) {
+      display: none;
+    }
+  }
+
+  &__list {
+    position: absolute;
+    z-index: var(--layer-menu);
+    display: none;
+    margin: 0;
+    padding: var(--space-2) var(--space-4);
+    border-block: 1px solid var(--color-border);
+    background-color: var(--color-structure);
+    inset-block-start: 100%;
+    inset-inline: 0;
+    list-style: none;
+    animation: c-nav-open var(--motion-base) var(--motion-ease);
+
+    @include from(lg) {
+      position: static;
+      display: flex;
+      gap: var(--space-6);
+      padding: 0;
+      border: 0;
+      animation: none;
+    }
+  }
+
+  &__toggle[aria-expanded='true'] + &__list {
+    display: grid;
+
+    @include from(lg) {
+      display: flex;
+    }
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    min-block-size: var(--target-size);
+    color: var(--color-text-medium);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    letter-spacing: var(--letter-spacing-caps);
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    &:hover {
+      color: var(--color-text);
+    }
+
+    &[aria-current='page'] {
+      color: var(--color-text);
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.5em;
+    }
+  }
+}
+
+// Baja desde el encabezado; con «reducir movimiento», sólo aparece.
+@keyframes c-nav-open {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--motion-distance)));
+  }
+}

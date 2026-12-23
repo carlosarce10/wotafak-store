@@ -1,0 +1,38 @@
+// Un grupo de enlaces con su título: las columnas del pie.
+.c-link-group {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: var(--space-2);
+
+  &__title {
+    font-size: var(--font-size-lg);
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-block-size: var(--target-size);
+    color: var(--color-text-medium);
+    font-size: var(--font-size-sm);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--color-text);
+      text-decoration: underline;
+    }
+  }
+
+  &__text {
+    margin-block: var(--space-2);
+    color: var(--color-text-medium);
+    font-size: var(--font-size-sm);
+  }
+}

@@ -1,0 +1,6 @@
+// Los puntos de quiebre, en em para que sigan la letra del navegador. Se usan
+// con el mixin `from` de tools/, nunca con el número (responsive.md).
+$breakpoints: (
+  // El encabezado cabe entero: el menú pasa a una fila y el WhatsApp dice su nombre.
+  lg: 72em,
+);

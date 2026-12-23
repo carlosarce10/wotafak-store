@@ -28,6 +28,14 @@ p {
   text-wrap: pretty;
 }
 
+// El nombre de la tienda junto al logo, en la letra de los titulares sin ser uno.
+b {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
 // Los controles no heredan la letra por defecto.
 button {
   font: inherit;

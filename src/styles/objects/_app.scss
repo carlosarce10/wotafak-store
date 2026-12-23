@@ -1,7 +1,7 @@
-// El marco de la app: la pantalla arriba y el pie siempre al final, aunque la
-// pantalla sea corta.
+// El marco de la app: el encabezado, la pantalla y el pie siempre al final,
+// aunque la pantalla sea corta.
 .l-app {
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template-rows: auto 1fr auto;
   min-block-size: 100dvh;
 }

@@ -1,0 +1,13 @@
+// La barra de aviso sobre el encabezado: la única cifra destacada de la
+// pantalla, el anticipo (skin.md).
+.c-announcement {
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--color-highlight);
+  color: var(--color-on-highlight);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  letter-spacing: var(--letter-spacing-caps);
+  text-align: center;
+  text-transform: uppercase;
+  text-wrap: balance;
+}

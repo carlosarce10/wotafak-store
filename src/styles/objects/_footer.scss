@@ -1,7 +1,41 @@
-// El pie del sitio: el mismo ancho que la pantalla, separado por un borde.
+// El pie del sitio: el mismo ancho que la pantalla, separado por un borde. Las
+// columnas se acomodan solas: de dos en dos en el teléfono, y todas en una fila
+// cuando caben. La última lleva un botón y pide más ancho.
 .l-footer {
+  display: grid;
+  gap: var(--space-8);
   inline-size: min(100% - var(--space-8), var(--page-max-width));
   margin-inline: auto;
-  padding-block: var(--space-6);
+  padding-block: var(--space-12) var(--space-6);
   border-block-start: 1px solid var(--color-border);
+
+  &__columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-8) var(--space-4);
+
+    > * {
+      flex: 1 1 9rem;
+    }
+
+    > :last-child {
+      flex-basis: 14rem;
+    }
+  }
+
+  &__end {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding-block-start: var(--space-6);
+    border-block-start: 1px solid var(--color-border);
+  }
+
+  &__legal {
+    color: var(--color-text-medium);
+    font-size: var(--font-size-xs);
+    text-wrap: balance;
+  }
 }
