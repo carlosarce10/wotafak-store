@@ -1,7 +1,15 @@
 // Los archivos del catálogo tal como los publica wotafak-social, con las
 // llaves en español (docs/catalog-contract.md).
 
-const WEEK_51 = {
+export const WEEK_50 = {
+  id: '2026-W50',
+  anio: 2026,
+  semana: 50,
+  desde: '2026-12-07',
+  hasta: '2026-12-13',
+};
+
+export const WEEK_51 = {
   id: '2026-W51',
   anio: 2026,
   semana: 51,

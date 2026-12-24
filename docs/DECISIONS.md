@@ -152,3 +152,21 @@ ID. Formato en `.claude/rules/docs.md`.
 - **Descartado:** el logo arriba a la izquierda, como decía la piel; copiar los
   colores y las fuentes del lienzo; un menú que tapa toda la pantalla, que para
   cuatro enlaces pide atrapar el foco sin ganar nada.
+
+## D-9 · Un drop anterior es una página, y el nuevo no sale en la lista
+
+- **Fecha:** 2026-12-23
+- **Decisión:** `/drops` lista las semanas del índice menos la primera, que es el
+  nuevo drop y vive en el inicio. Cada una abre `/drops/<semana>`
+  (`/drops/2026-W50`), con los mismos bloques que el inicio. Una semana que no
+  está en el índice dice que no se encontró, sin pedir su archivo. Del lienzo
+  viene la sección «Últimos drops», con la portada cuadrada y el título debajo
+  (D-8).
+- **Por qué:**
+  - **Página y no panel:** una semana trae hasta 168 modelos y no cabe en un
+    panel (`pages.md`). Además, su enlace se puede mandar por WhatsApp.
+  - **Sin el nuevo:** el título dice «anteriores», y el nuevo ya está a un toque.
+  - **Cuadrada:** casi todas las portadas son una mano en vertical; en el 3:2 del
+    lienzo, el tenis saldría chico.
+- **Descartado:** todas las semanas seguidas en una sola página, que pediría
+  cientos de fotos.

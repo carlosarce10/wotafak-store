@@ -1,0 +1,33 @@
+// Una foto del catálogo en su cuadro. Se acomoda según su modo: la mano pegada
+// al borde por donde sale el brazo, el tenis suelto con aire y la foto completa
+// llenando el cuadro.
+.c-photo {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  object-fit: contain;
+  object-position: var(--photo-x, 50%) var(--photo-y, 50%);
+
+  &--cutout {
+    padding: var(--space-4);
+  }
+
+  &--full {
+    object-fit: cover;
+  }
+
+  &--left {
+    --photo-x: 0%;
+  }
+
+  &--right {
+    --photo-x: 100%;
+  }
+
+  &--bottom {
+    --photo-y: 100%;
+  }
+}

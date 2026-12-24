@@ -93,7 +93,7 @@ _Cómo:_ la IA lista los bugs de producción del gestor de tickets (si están et
 _Optimiza:_ mandar cada cosa a la capa más barata que la cubra.
 _Cómo:_ clasificar los módulos de `src/`. Lógica: utilidades, composables o hooks, stores, transformaciones de datos. Conexión: vistas, layouts y wrappers de librerías.
 
-- **Respuesta:** Lógica: `src/lib/`, `src/api/http.ts`, los esquemas de `src/api/catalog.ts` y `src/ui/useSkeleton.ts`. Conexión: `src/app/`, `src/catalog/HomePage.tsx` (que además decide el orden de los estados) y el resto de `src/ui/`.
+- **Respuesta:** Lógica: `src/lib/`, `src/api/http.ts`, los esquemas de `src/api/catalog.ts` y `src/ui/useSkeleton.ts`. Conexión: `src/app/`, `src/catalog/` (donde `DropModels.tsx` y `DropsPage.tsx` deciden además el orden de los estados) y el resto de `src/ui/`.
 - **Evidencia:** lectura de `src/`.
 - **Certeza:** alta.
 

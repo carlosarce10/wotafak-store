@@ -1,4 +1,5 @@
 import type { ComponentProps } from 'react';
+import { CatalogPhoto, type PhotoFit } from './CatalogPhoto';
 
 interface Picture {
   url: string;
@@ -6,16 +7,13 @@ interface Picture {
   height: number;
 }
 
-interface ProductCardProps extends Omit<ComponentProps<'a'>, 'children' | 'className'> {
+interface ProductCardProps extends PhotoFit, Omit<ComponentProps<'a'>, 'children' | 'className'> {
   /** Lo que dice el enlace en voz alta; incluye la REF: «Pedir P0040-02 por WhatsApp». */
   'aria-label': string;
   /** La REF del modelo, P0040-02 (N1). */
   code: string;
   image: Picture;
   thumb: Picture;
-  /** `hand`: la mano sale por `edges`; `cutout`: el tenis suelto; `full`: la foto entera. */
-  fit: 'hand' | 'cutout' | 'full';
-  edges: readonly ('bottom' | 'left' | 'right')[];
   loading?: 'eager' | 'lazy';
 }
 
@@ -41,27 +39,17 @@ export function ProductCard({
   loading = 'lazy',
   ...props
 }: ProductCardProps) {
-  // Con brazo a los dos lados, ninguno manda: se queda centrada a lo ancho.
-  const bothSides = edges.includes('left') && edges.includes('right');
-  const sides = bothSides ? edges.filter((edge) => edge === 'bottom') : edges;
-  const modifiers = fit === 'hand' ? sides : [fit];
-  const photoClass = [
-    'c-product-card__photo',
-    ...modifiers.map((m) => `c-product-card__photo--${m}`),
-  ];
-
   return (
     <a className="c-product-card" {...props}>
-      <img
-        className={photoClass.join(' ')}
+      <CatalogPhoto
         src={thumb.url}
         srcSet={`${thumb.url} ${descriptor(thumb, fit)}w, ${image.url} ${descriptor(image, fit)}w`}
         sizes={SIZES}
         width={thumb.width}
         height={thumb.height}
-        alt=""
+        fit={fit}
+        edges={edges}
         loading={loading}
-        decoding="async"
       />
       <data className="c-product-card__ref" value={code}>
         {code}
