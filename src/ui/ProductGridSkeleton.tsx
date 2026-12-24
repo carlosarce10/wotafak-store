@@ -1,5 +1,5 @@
-// Dos filas de cinco: llenan la vista del teléfono y la de un monitor.
-const TILES = Array.from({ length: 10 }, (_, n) => `tile-${n}`);
+// Dos filas de nueve, las del ancho máximo: llenan también la vista del teléfono.
+const TILES = Array.from({ length: 18 }, (_, n) => `tile-${n}`);
 
 interface ProductGridSkeletonProps {
   /** Lo que se anuncia una sola vez al lector de pantalla: «Cargando los modelos». */
