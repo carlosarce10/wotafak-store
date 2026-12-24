@@ -1,0 +1,31 @@
+// Pasos numerados, uno por bloque: en columna en el teléfono y lado a lado
+// cuando caben.
+.c-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    display: grid;
+    align-content: start;
+    gap: var(--space-3);
+    padding: var(--space-6);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface);
+  }
+
+  &__number {
+    display: block;
+    margin-block-end: var(--space-2);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-3xl);
+  }
+
+  &__text {
+    max-inline-size: 48ch;
+    color: var(--color-text-medium);
+  }
+}

@@ -31,7 +31,8 @@ Sólo compradores. La tienda no se administra desde aquí.
    marca. Nunca por talla ni por precio. Las fotos aún no traen tipo ni marca
    (`docs/catalog-contract.md`): el filtro espera a que los traigan.
 4. Saber cómo apartar: con un anticipo de $300 como mínimo, por transferencia o
-   en efectivo, después de confirmar con el proveedor.
+   en efectivo, después de confirmar con el proveedor. El resto se abona a su
+   ritmo, en máximo 4 semanas, y se entrega al liquidar (D-10).
 5. Ver los drops anteriores, semana por semana, desde el primero (D-7).
 
 ## Restricciones

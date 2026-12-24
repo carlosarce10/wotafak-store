@@ -3,6 +3,12 @@
 Una entrada por integración en `main`, la más reciente arriba. Formato en la
 `.claude/rules/docs.md`.
 
+## 2026-12-23 · Cómo apartar (feat/how-to-order)
+
+- «Cómo apartar» explica en tres pasos cómo pedir un modelo, con cuánto se
+  aparta y que se abona a su ritmo, en máximo 4 semanas (D-10).
+- Falta una sola pantalla para publicar: Contacto (I-3).
+
 ## 2026-12-23 · Drops anteriores (feat/past-drops)
 
 - «Drops anteriores» lista cada semana que ya pasó, con su portada, sus días y
