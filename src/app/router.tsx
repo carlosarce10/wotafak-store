@@ -30,7 +30,12 @@ export function createRoutes(): RouteObject[] {
             Component: async () => (await import('@/catalog/DropPage')).DropPage,
           },
         },
-        comingSoon('como-pedir', 'Cómo apartar', 'Cómo pedir tu modelo y apartarlo con anticipo.'),
+        {
+          path: 'como-pedir',
+          lazy: {
+            Component: async () => (await import('@/info/HowToOrderPage')).HowToOrderPage,
+          },
+        },
         comingSoon('contacto', 'Contacto', 'Dónde encontrarnos y cómo escribirnos.'),
       ],
     },
@@ -39,7 +44,7 @@ export function createRoutes(): RouteObject[] {
 
 export const router = createBrowserRouter(createRoutes());
 
-// TODO(I-3): cada una cambia por su pantalla; la tienda no se publica con ellas.
+// TODO(I-3): cambia por su pantalla; la tienda no se publica con ella.
 function comingSoon(path: string, title: string, description: string): RouteObject {
   return {
     path,

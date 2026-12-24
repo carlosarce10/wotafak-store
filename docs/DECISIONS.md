@@ -129,17 +129,17 @@ ID. Formato en `.claude/rules/docs.md`.
   de aviso, el encabezado con el logo al centro y el pie en columnas. Lo que
   cambia al pasarlo a la tienda:
 
-  | En el lienzo                                                  | En la tienda                                                         | Por qué                                                            |
-  | ------------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------ |
-  | Blanco, `#141414` y Archivo                                   | Los tokens: oscuro por defecto, Anton y Montserrat                   | D-4 y D-5                                                          |
-  | Precio y etiquetas «Agotado» y «Apartado»                     | Sólo la REF                                                          | `PRODUCT.md`: ni precios ni existencias                            |
-  | Buscador, «Mi cuenta» y «Mis apartados»                       | «Pedir por WhatsApp»                                                 | Sin cuentas ni carrito; buscar espera a que haya tipo y marca      |
-  | Newsletter con correo                                         | «Entérate primero», con el botón al grupo de WhatsApp                | Sin backend, y el grupo ya es ese canal                            |
-  | Títulos encima de las fotos                                   | El título va debajo                                                  | `skin.md`: nada encima del producto                                |
-  | Letras de 9 a 11 px                                           | 12 px como mínimo                                                    | `PRODUCT.md`                                                       |
-  | Pensado a 1400 px                                             | Teléfono primero, desde 360 px                                       | `PRODUCT.md`                                                       |
-  | «Envíos a todo México», «abonas a tu ritmo», «antes de Reyes» | Lo de `src/lib/shop.ts`                                              | Carlos: no son ciertos, o son de temporada                         |
-  | Encabezado de página sin icono                                | Igual: la navegación tampoco lleva iconos (`pages.md` pide el mismo) | El lienzo es tipográfico, y un icono por sección no ayuda a elegir |
+  | En el lienzo                              | En la tienda                                                         | Por qué                                                            |
+  | ----------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------ |
+  | Blanco, `#141414` y Archivo               | Los tokens: oscuro por defecto, Anton y Montserrat                   | D-4 y D-5                                                          |
+  | Precio y etiquetas «Agotado» y «Apartado» | Sólo la REF                                                          | `PRODUCT.md`: ni precios ni existencias                            |
+  | Buscador, «Mi cuenta» y «Mis apartados»   | «Pedir por WhatsApp»                                                 | Sin cuentas ni carrito; buscar espera a que haya tipo y marca      |
+  | Newsletter con correo                     | «Entérate primero», con el botón al grupo de WhatsApp                | Sin backend, y el grupo ya es ese canal                            |
+  | Títulos encima de las fotos               | El título va debajo                                                  | `skin.md`: nada encima del producto                                |
+  | Letras de 9 a 11 px                       | 12 px como mínimo                                                    | `PRODUCT.md`                                                       |
+  | Pensado a 1400 px                         | Teléfono primero, desde 360 px                                       | `PRODUCT.md`                                                       |
+  | «Envíos a todo México», «antes de Reyes»  | Lo de `src/lib/shop.ts`                                              | Carlos: no son ciertos, o son de temporada                         |
+  | Encabezado de página sin icono            | Igual: la navegación tampoco lleva iconos (`pages.md` pide el mismo) | El lienzo es tipográfico, y un icono por sección no ayuda a elegir |
 
   El anticipo de $300 va en la barra de aviso, que está en todas las pantallas:
   es su cifra destacada, y ninguna la repite en otra pastilla. En el teléfono la
@@ -170,3 +170,15 @@ ID. Formato en `.claude/rules/docs.md`.
     lienzo, el tenis saldría chico.
 - **Descartado:** todas las semanas seguidas en una sola página, que pediría
   cientos de fotos.
+
+## D-10 · El apartado se abona a su ritmo, en máximo 4 semanas
+
+- **Fecha:** 2026-12-23
+- **Decisión:** después del anticipo, el resto se abona sin montos ni fechas
+  fijas, con un máximo de 4 semanas, y se entrega al liquidar. Lo dice «Cómo
+  apartar», en tres pasos que vienen del lienzo, y el plazo vive en
+  `src/lib/shop.ts`.
+- **Por qué:** lo confirmó Carlos. Corrige a D-8, que daba «abonas a tu ritmo»
+  por falso.
+- **Descartado:** decir qué pasa con el anticipo si alguien cancela o no liquida
+  a tiempo: no está definido, y publicarlo sería inventarlo.

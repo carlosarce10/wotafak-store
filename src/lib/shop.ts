@@ -14,6 +14,8 @@ export const SHOP = {
   },
   depositPesos: 300,
   payment: 'transferencia o efectivo',
+  // Lo más que se puede tardar en liquidar un apartado (D-10).
+  payoffWeeks: 4,
   delivery: 'pide antes del viernes y llega el fin de semana',
 } as const;
 
