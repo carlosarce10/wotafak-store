@@ -1,0 +1,35 @@
+// Un bloque corto de una pantalla informativa: un paso o una forma de contacto.
+// Su número o su icono, el título, una línea y, si la lleva, su acción.
+.c-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+
+  &__number {
+    display: block;
+    margin-block-end: var(--space-2);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-3xl);
+  }
+
+  // Los iconos miden según la letra (_icon.scss).
+  &__icon {
+    color: var(--color-text-medium);
+    font-size: var(--font-size-2xl);
+    line-height: 1;
+  }
+
+  &__text {
+    max-inline-size: 48ch;
+    color: var(--color-text-medium);
+  }
+
+  // Abajo, para que los botones de una fila queden a la misma altura.
+  &__action {
+    margin-block-start: auto;
+    padding-block-start: var(--space-2);
+  }
+}

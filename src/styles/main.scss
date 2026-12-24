@@ -24,6 +24,7 @@
   @include meta.load-css('objects/footer');
   @include meta.load-css('objects/stack');
   @include meta.load-css('objects/photo-grid');
+  @include meta.load-css('objects/panel-grid');
 }
 
 @layer components {
@@ -36,7 +37,7 @@
   @include meta.load-css('components/segmented');
   @include meta.load-css('components/button');
   @include meta.load-css('components/heading');
-  @include meta.load-css('components/steps');
+  @include meta.load-css('components/panel');
   @include meta.load-css('components/photo');
   @include meta.load-css('components/product-card');
   @include meta.load-css('components/drop-card');
