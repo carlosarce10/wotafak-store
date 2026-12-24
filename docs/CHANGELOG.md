@@ -3,6 +3,13 @@
 Una entrada por integración en `main`, la más reciente arriba. Formato en la
 `.claude/rules/docs.md`.
 
+## 2026-12-23 · La página llena la pantalla (feat/wide-container)
+
+- En un monitor, el encabezado, los modelos y el pie ocupan casi todo el ancho,
+  hasta 2560 px, en vez de quedarse en 1152 px. En el teléfono no cambia nada.
+- El ancho de más suma modelos por fila, hasta nueve, y las fotos conservan un
+  tamaño parecido.
+
 ## 2026-12-23 · El marco de la tienda (feat/app-shell)
 
 - Toda pantalla lleva la barra del anticipo, el encabezado con menú, logo y
