@@ -17,16 +17,6 @@ https://img.wotafak23.com/web/semanas/2026-W51.json` no trae
   cambio de `wotafak-social` con su prueba de la sonda, después de comprobar que
   el hosting tiene el módulo.
 
-### 🔴 I-3 · Contacto es una pantalla provisional
-
-- **Dónde:** `comingSoon` en `src/app/router.tsx` y
-  `src/info/ComingSoonPage.tsx`.
-- **Qué pasa:** `/contacto` abre con su título y «Estamos preparando esta
-  página», con el WhatsApp a la mano. Está para que ningún enlace del menú o del
-  pie acabe en un 404.
-- **Qué se decidió:** la tienda no se publica con ella. Se cambia por su
-  pantalla, y entonces se borran las dos piezas.
-
 ### 🟡 I-4 · El enlace compartido no lleva foto
 
 - **Dónde:** los metadatos `og:` de `index.html`.
@@ -46,4 +36,5 @@ https://img.wotafak23.com/web/semanas/2026-W51.json` no trae
 
 ## Resueltos
 
+- I-3 · Contacto es una pantalla provisional — 9527b90, 2026-12-23
 - I-1 · El QueryClient reintenta cualquier error — 141fb2c, 2026-12-22

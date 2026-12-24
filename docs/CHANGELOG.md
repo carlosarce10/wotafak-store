@@ -3,6 +3,12 @@
 Una entrada por integración en `main`, la más reciente arriba. Formato en la
 `.claude/rules/docs.md`.
 
+## 2026-12-23 · Contacto (feat/contact-page)
+
+- «Contacto» reúne el WhatsApp de la tienda, el grupo donde se avisa cada drop,
+  Instagram y Facebook, cada uno con su botón.
+- Ya no queda ninguna pantalla provisional (I-3).
+
 ## 2026-12-23 · Cómo apartar (feat/how-to-order)
 
 - «Cómo apartar» explica en tres pasos cómo pedir un modelo, con cuánto se
