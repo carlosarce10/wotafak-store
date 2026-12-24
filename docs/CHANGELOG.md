@@ -3,6 +3,14 @@
 Una entrada por integración en `main`, la más reciente arriba. Formato en la
 `.claude/rules/docs.md`.
 
+## 2026-12-23 · Drops anteriores (feat/past-drops)
+
+- «Drops anteriores» lista cada semana que ya pasó, con su portada, sus días y
+  cuántos modelos trae; al tocarla se abren sus modelos (D-9).
+- Cada drop tiene su propia dirección, que se puede mandar por WhatsApp.
+- El pie enlaza la página de Facebook. Faltan dos pantallas: Cómo apartar y
+  Contacto (I-3).
+
 ## 2026-12-23 · La página llena la pantalla (feat/wide-container)
 
 - En un monitor, el encabezado, los modelos y el pie ocupan casi todo el ancho,

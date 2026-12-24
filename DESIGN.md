@@ -159,6 +159,20 @@ REF ya escrita y se lee en voz alta «Pedir P0040-02 por WhatsApp».
 La rejilla deja 2 px entre fotos (`--space-hairline`): dos columnas desde
 360 px y hasta nueve. Mientras carga, el esqueleto repite la foto y la REF.
 
+## Tarjeta de drop
+
+Lo que enseña cada semana en «Drops anteriores», en la misma rejilla que los
+modelos. La tarjeta entera es un enlace a los modelos de esa semana (N4).
+
+| Campo                     | Nivel  | Cómo se ve                                                         |
+| ------------------------- | ------ | ------------------------------------------------------------------ |
+| Portada                   | N1     | Cuadrada y acomodada como la foto de un modelo; nada va encima     |
+| Semana                    | N1     | «Semana 50», en Anton, debajo de la portada                        |
+| Días                      | N2     | «7–13 de dic»                                                      |
+| Cuántos modelos           | N3     | «105 modelos», en `--color-text-medium`                            |
+| REF de la portada         | Oculto | Se ve al abrir el drop; aquí parecería que la tarjeta es un modelo |
+| Año, modo, lados, medidas | Oculto | Datos internos: acomodan la portada o van en la dirección          |
+
 ## Contraste
 
 Comprobado con `contrast.mjs` (skill `/frontend-standards:skin`) el

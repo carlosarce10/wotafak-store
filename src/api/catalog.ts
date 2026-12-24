@@ -101,6 +101,9 @@ const indexSchema = z
     weekByCarousel: index.carruseles,
   }));
 
+/** Una semana como la resume el índice: sus días, cuántos modelos trae y su portada. */
+export type CatalogIndexWeek = z.output<typeof indexSchema>['weeks'][number];
+
 const weekSchema = z
   .object({ version: z.literal(1), ...weekFields, modelos: z.array(modelSchema) })
   .transform((week) => ({

@@ -66,6 +66,17 @@ export function SiteFooter() {
             <li>
               <a
                 className="c-link-group__link"
+                href={SHOP.facebook.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <SocialIcon name="facebook" />
+                Facebook
+              </a>
+            </li>
+            <li>
+              <a
+                className="c-link-group__link"
                 href={whatsappLink(SHOP.whatsapp.phone, HELP_MESSAGE)}
                 target="_blank"
                 rel="noreferrer"

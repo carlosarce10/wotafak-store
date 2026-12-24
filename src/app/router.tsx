@@ -18,7 +18,18 @@ export function createRoutes(): RouteObject[] {
             Component: async () => (await import('@/catalog/HomePage')).HomePage,
           },
         },
-        comingSoon('drops', 'Drops anteriores', 'Todo lo que ha llegado, semana por semana.'),
+        {
+          path: 'drops',
+          lazy: {
+            Component: async () => (await import('@/catalog/DropsPage')).DropsPage,
+          },
+        },
+        {
+          path: 'drops/:weekId',
+          lazy: {
+            Component: async () => (await import('@/catalog/DropPage')).DropPage,
+          },
+        },
         comingSoon('como-pedir', 'Cómo apartar', 'Cómo pedir tu modelo y apartarlo con anticipo.'),
         comingSoon('contacto', 'Contacto', 'Dónde encontrarnos y cómo escribirnos.'),
       ],

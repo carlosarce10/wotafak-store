@@ -1,0 +1,33 @@
+// La tarjeta de un drop (cards.md): la portada, la semana, sus días y cuántos
+// modelos trae. Toda ella es el enlace a sus modelos.
+.c-drop-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: var(--space-3);
+  padding-block-end: var(--space-6);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  text-decoration: none;
+
+  &__body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-1);
+    padding-inline: var(--space-1);
+  }
+
+  &__title {
+    font-size: var(--font-size-xl);
+  }
+
+  &:hover &__title {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
+
+  &__count {
+    color: var(--color-text-medium);
+  }
+}
