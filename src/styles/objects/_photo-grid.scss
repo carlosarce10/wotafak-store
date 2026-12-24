@@ -1,10 +1,12 @@
-// Rejilla de fotos casi pegadas: 2 columnas desde 360 px y a lo más 5, sin
-// puntos de quiebre. Cada columna mide al menos 9.5rem o un quinto del ancho.
+// Rejilla de fotos casi pegadas: 2 columnas desde 360 px y hasta 9, sin puntos
+// de quiebre. Cada columna mide al menos 9.5rem o un quinto del ancho; desde
+// 16rem ya no crece ese mínimo, y el ancho de más suma columnas.
+// Si cambia, cambia también `SIZES` en ProductCard.tsx.
 .o-photo-grid {
   display: grid;
   grid-template-columns: repeat(
     auto-fill,
-    minmax(max(9.5rem, (100% - 4 * var(--space-hairline)) / 5), 1fr)
+    minmax(max(9.5rem, min((100% - 4 * var(--space-hairline)) / 5, 16rem)), 1fr)
   );
   gap: var(--space-hairline);
   margin: 0;

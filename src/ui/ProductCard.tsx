@@ -19,10 +19,12 @@ interface ProductCardProps extends Omit<ComponentProps<'a'>, 'children' | 'class
   loading?: 'eager' | 'lazy';
 }
 
-// El ancho de una columna de o-photo-grid: el de la página (100vw menos 2rem
-// de margen, hasta 72rem) entre 2, 3, 4 o 5 columnas, según el ancho.
+// El ancho de una columna de o-photo-grid: el de la página entre sus columnas,
+// que es 100vw menos dos --page-gutter (2rem, y desde 75em, 8vw - 4rem). Desde seis
+// columnas, el ancho de más suma columnas y cada una se queda entre 16 y 18rem.
 const SIZES = [
-  '(min-width: 74em) 14.3rem',
+  '(min-width: 100.7em) 17rem',
+  '(min-width: 75em) calc((92vw + 4rem) / 5)',
   '(min-width: 50em) calc((100vw - 2rem) / 5)',
   '(min-width: 40.375em) calc((100vw - 2rem) / 4)',
   '(min-width: 30.75em) calc((100vw - 2rem) / 3)',

@@ -3,7 +3,7 @@
   display: grid;
   align-content: start;
   gap: var(--space-4);
-  inline-size: min(100% - var(--space-8), var(--page-max-width));
+  inline-size: min(100% - 2 * var(--page-gutter), var(--page-max-width));
   margin-inline: auto;
   padding-block: var(--space-8);
 }

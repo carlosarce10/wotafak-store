@@ -96,7 +96,10 @@
 
   // Maquetación: 48 px de objetivo táctil (PRODUCT.md)
   --target-size: 3rem;
-  --page-max-width: 72rem;
+  --page-max-width: 160rem;
+
+  // El aire a cada lado: 16 px hasta 1200 px de ancho, y de ahí crece poco a poco
+  --page-gutter: clamp(1rem, 4vw - 2rem, 4rem);
   --logo-size: 2.5rem;
 
   // Apilado: lo que se despliega va sobre la pantalla, y el atajo, sobre todo

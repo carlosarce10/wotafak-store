@@ -125,6 +125,8 @@ la tienda y por qué está en D-8.
 - **Pie** en columnas (Soporte, Más información, Comunidad y Entérate primero),
   transparente para que se vea el brillo de abajo; al final, el logo, la línea
   legal y el selector de tema.
+- **Ancho:** el contenido llena la pantalla hasta 160rem (`--page-max-width`), con
+  16 px a cada lado en el teléfono y hasta 64 px en un monitor (`--page-gutter`).
 - **Rejillas de foto** con 2 px de separación y el pie debajo de cada foto.
 
 ## Componentes de la casa
@@ -155,7 +157,7 @@ REF ya escrita y se lee en voz alta «Pedir P0040-02 por WhatsApp».
 | Modo, lados y medidas   | Oculto | No se ven: acomodan la foto y reservan su lugar                                                                                                                               |
 
 La rejilla deja 2 px entre fotos (`--space-hairline`): dos columnas desde
-360 px y hasta cinco. Mientras carga, el esqueleto repite la foto y la REF.
+360 px y hasta nueve. Mientras carga, el esqueleto repite la foto y la REF.
 
 ## Contraste
 
