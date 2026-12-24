@@ -1,7 +1,6 @@
 // Los datos de la tienda. El dueño es `tienda` en config/social.json de
 // wotafak-social: aquí se copian para que el WhatsApp funcione aunque el
 // catálogo no cargue, y si cambian, cambian en los dos (DECISIONS → D-6).
-// Facebook sólo tiene el nombre de la página: su URL está pendiente.
 export const SHOP = {
   whatsapp: { label: '+52 55 4078 8512', phone: '525540788512' },
   group: {
@@ -9,7 +8,10 @@ export const SHOP = {
     url: 'https://chat.whatsapp.com/Hs8jfFBtxyCJQngfhdA77N',
   },
   instagram: { handle: '@wotafak23', url: 'https://www.instagram.com/wotafak23/' },
-  facebook: { name: 'Wotafak' },
+  facebook: {
+    name: 'Wotafak',
+    url: 'https://www.facebook.com/profile.php?id=100065211352363',
+  },
   depositPesos: 300,
   payment: 'transferencia o efectivo',
   delivery: 'pide antes del viernes y llega el fin de semana',

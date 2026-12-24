@@ -25,8 +25,7 @@ https://img.wotafak23.com/web/semanas/2026-W51.json` no trae
   «Estamos preparando esta página», con el WhatsApp a la mano. Están para que
   ningún enlace del menú o del pie acabe en un 404.
 - **Qué se decidió:** la tienda no se publica con ellas. Cada una se cambia por
-  su pantalla, y con la última se borran las dos piezas. Contacto espera la
-  dirección de la página de Facebook, que tampoco está en el pie.
+  su pantalla, y con la última se borran las dos piezas.
 
 ### 🟡 I-4 · El enlace compartido no lleva foto
 

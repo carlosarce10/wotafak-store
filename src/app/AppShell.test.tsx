@@ -44,6 +44,14 @@ describe('enlaces', () => {
   );
 
   it.each([
+    ['Instagram', SHOP.instagram.url],
+    ['Facebook', SHOP.facebook.url],
+  ])('«%s» del pie abre la página de la tienda', async (label, url) => {
+    await openStore();
+    expect(footer().getByRole('link', { name: label })).toHaveAttribute('href', url);
+  });
+
+  it.each([
     ['Estado de mi apartado', 'mi apartado'],
     ['Entregas', 'la entrega'],
     ['Cambios y devoluciones', 'cambios y devoluciones'],
