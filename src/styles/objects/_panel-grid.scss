@@ -1,0 +1,19 @@
+// Bloques del mismo peso: en columna en el teléfono y lado a lado cuando caben.
+.o-panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  // Cuatro: de uno en uno, de dos en dos o todos en fila, nunca tres y uno
+  // suelto. Cada uno mide al menos 18rem, para que su botón quepa en un renglón;
+  // si los cuatro no caben (75rem), el mínimo salta a la mitad del ancho.
+  &--four {
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(clamp(18rem, (75rem - 100%) * 999, (100% - var(--space-4)) / 2), 1fr)
+    );
+  }
+}

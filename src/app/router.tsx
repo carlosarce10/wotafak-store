@@ -36,23 +36,15 @@ export function createRoutes(): RouteObject[] {
             Component: async () => (await import('@/info/HowToOrderPage')).HowToOrderPage,
           },
         },
-        comingSoon('contacto', 'Contacto', 'Dónde encontrarnos y cómo escribirnos.'),
+        {
+          path: 'contacto',
+          lazy: {
+            Component: async () => (await import('@/info/ContactPage')).ContactPage,
+          },
+        },
       ],
     },
   ];
 }
 
 export const router = createBrowserRouter(createRoutes());
-
-// TODO(I-3): cambia por su pantalla; la tienda no se publica con ella.
-function comingSoon(path: string, title: string, description: string): RouteObject {
-  return {
-    path,
-    lazy: {
-      element: async () => {
-        const { ComingSoonPage } = await import('@/info/ComingSoonPage');
-        return <ComingSoonPage title={title} description={description} />;
-      },
-    },
-  };
-}

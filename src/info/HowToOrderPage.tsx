@@ -23,17 +23,17 @@ export function HowToOrderPage() {
   return (
     <>
       <PageHeader title="Cómo apartar" description="Aparta tu modelo en tres pasos." />
-      <ol className="c-steps">
+      <ol className="o-panel-grid">
         {STEPS.map((step, position) => (
-          <li key={step.title} className="c-steps__item">
+          <li key={step.title} className="c-panel">
             <h2>
               {/* El lector ya dice el número de la lista. */}
-              <span className="c-steps__number" aria-hidden="true">
+              <span className="c-panel__number" aria-hidden="true">
                 {position + 1}
               </span>
               {step.title}
             </h2>
-            <p className="c-steps__text">{step.text}</p>
+            <p className="c-panel__text">{step.text}</p>
           </li>
         ))}
       </ol>
